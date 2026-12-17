@@ -1,6 +1,6 @@
 # 三角洲行动 · 改枪方案生成器
 
-> **GitHub 仓库**：<https://github.com/Maple-Ling/delta-force-gun-builder>（私有）
+> **GitHub 仓库**：<https://github.com/Maple-Ling/delta-force-gun-builder>（公开）
 > 后续同步方式与 NAS 来源见 [`项目地址.md`](项目地址.md)。
 
 ## 网页版（推荐）
