@@ -5,6 +5,14 @@ tools/.admin_tokens.json
 tools/admin.pw
 .acl-report/
 
+# 仅本地保留的分析/备份/非源码文件（不同步到 GitHub）
+/backup/
+/机制分析-枪械配件属性组合.md
+/弹道数据.txt
+/弹道倾向-填写表.txt
+/精校显示-实验.png
+/三角洲改枪-部署包.zip
+
 # Python 缓存
 __pycache__/
 *.py[cod]
