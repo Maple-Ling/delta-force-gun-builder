@@ -1,0 +1,626 @@
+{
+ "_updated": "2026-11-06 23:10:06",
+ "guns": [
+  {
+   "objectID": 18010000001,
+   "name": "M4A1突击步枪",
+   "category": "步枪",
+   "price": 129953,
+   "priceM": 176378,
+   "slotCount": 22,
+   "optionCount": 199
+  },
+  {
+   "objectID": 18010000006,
+   "name": "AKM突击步枪",
+   "category": "步枪",
+   "price": 102147,
+   "priceM": 129192,
+   "slotCount": 23,
+   "optionCount": 213
+  },
+  {
+   "objectID": 18010000008,
+   "name": "QBZ95-1突击步枪",
+   "category": "步枪",
+   "price": 49728,
+   "priceM": 59058,
+   "slotCount": 19,
+   "optionCount": 145
+  },
+  {
+   "objectID": 18010000010,
+   "name": "AKS-74U突击步枪",
+   "category": "步枪",
+   "price": 12058,
+   "priceM": 12068,
+   "slotCount": 17,
+   "optionCount": 158
+  },
+  {
+   "objectID": 18010000012,
+   "name": "ASh-12战斗步枪",
+   "category": "步枪",
+   "price": 154646,
+   "priceM": 181321,
+   "slotCount": 13,
+   "optionCount": 134
+  },
+  {
+   "objectID": 18010000013,
+   "name": "K416突击步枪",
+   "category": "步枪",
+   "price": 228234,
+   "priceM": 244164,
+   "slotCount": 24,
+   "optionCount": 203
+  },
+  {
+   "objectID": 18010000014,
+   "name": "M16A4突击步枪",
+   "category": "步枪",
+   "price": 12295,
+   "priceM": 12282,
+   "slotCount": 20,
+   "optionCount": 180
+  },
+  {
+   "objectID": 18010000015,
+   "name": "AUG突击步枪",
+   "category": "步枪",
+   "price": 143734,
+   "priceM": 180454,
+   "slotCount": 19,
+   "optionCount": 154
+  },
+  {
+   "objectID": 18010000016,
+   "name": "M7战斗步枪",
+   "category": "步枪",
+   "price": 165599,
+   "priceM": 176289,
+   "slotCount": 22,
+   "optionCount": 188
+  },
+  {
+   "objectID": 18010000017,
+   "name": "SG552突击步枪",
+   "category": "步枪",
+   "price": 39059,
+   "priceM": 64099,
+   "slotCount": 19,
+   "optionCount": 192
+  },
+  {
+   "objectID": 18010000018,
+   "name": "AK-12突击步枪",
+   "category": "步枪",
+   "price": 120552,
+   "priceM": 156732,
+   "slotCount": 24,
+   "optionCount": 202
+  },
+  {
+   "objectID": 18010000021,
+   "name": "SCARH战斗步枪",
+   "category": "步枪",
+   "price": 123400,
+   "priceM": 138450,
+   "slotCount": 23,
+   "optionCount": 203
+  },
+  {
+   "objectID": 18010000023,
+   "name": "G3战斗步枪",
+   "category": "步枪",
+   "price": 53142,
+   "priceM": 76617,
+   "slotCount": 18,
+   "optionCount": 182
+  },
+  {
+   "objectID": 18010000024,
+   "name": "PTR-32突击步枪",
+   "category": "步枪",
+   "price": 50468,
+   "priceM": 64238,
+   "slotCount": 16,
+   "optionCount": 170
+  },
+  {
+   "objectID": 18010000031,
+   "name": "CAR-15突击步枪",
+   "category": "步枪",
+   "price": 12313,
+   "priceM": 12313,
+   "slotCount": 21,
+   "optionCount": 196
+  },
+  {
+   "objectID": 18010000037,
+   "name": "AS Val突击步枪",
+   "category": "步枪",
+   "price": 157151,
+   "priceM": 172871,
+   "slotCount": 17,
+   "optionCount": 149
+  },
+  {
+   "objectID": 18010000038,
+   "name": "腾龙突击步枪",
+   "category": "步枪",
+   "price": 123182,
+   "priceM": 147222,
+   "slotCount": 21,
+   "optionCount": 183
+  },
+  {
+   "objectID": 18010000040,
+   "name": "K437突击步枪",
+   "category": "步枪",
+   "price": 154909,
+   "priceM": 192324,
+   "slotCount": 19,
+   "optionCount": 188
+  },
+  {
+   "objectID": 18010000042,
+   "name": "KC17突击步枪",
+   "category": "步枪",
+   "price": 225271,
+   "priceM": 240991,
+   "slotCount": 17,
+   "optionCount": 176
+  },
+  {
+   "objectID": 18010000043,
+   "name": "MK47突击步枪",
+   "category": "步枪",
+   "price": 143976,
+   "priceM": 154646,
+   "slotCount": 20,
+   "optionCount": 184
+  },
+  {
+   "objectID": 18010000044,
+   "name": "MCX LT突击步枪",
+   "category": "步枪",
+   "price": 116194,
+   "priceM": 131494,
+   "slotCount": 21,
+   "optionCount": 197
+  },
+  {
+   "objectID": 18010000045,
+   "name": "AR57突击步枪",
+   "category": "步枪",
+   "price": 165316,
+   "priceM": 170651,
+   "slotCount": 17,
+   "optionCount": 159
+  },
+  {
+   "objectID": 18010000049,
+   "name": "RM277突击步枪",
+   "category": "步枪",
+   "price": 117965,
+   "priceM": 127040,
+   "slotCount": 21,
+   "optionCount": 167
+  },
+  {
+   "objectID": 18010000051,
+   "name": "MDR战斗步枪",
+   "category": "步枪",
+   "price": 130088,
+   "priceM": 150908,
+   "slotCount": 17,
+   "optionCount": 144
+  },
+  {
+   "objectID": 18010000052,
+   "name": "AN94突击步枪",
+   "category": "步枪",
+   "price": 150702,
+   "priceM": null,
+   "slotCount": 7,
+   "optionCount": 88
+  },
+  {
+   "objectID": 18020000001,
+   "name": "MP5冲锋枪",
+   "category": "冲锋枪",
+   "price": 47672,
+   "priceM": 58452,
+   "slotCount": 13,
+   "optionCount": 167
+  },
+  {
+   "objectID": 18020000002,
+   "name": "P90冲锋枪",
+   "category": "冲锋枪",
+   "price": 79255,
+   "priceM": 91455,
+   "slotCount": 13,
+   "optionCount": 145
+  },
+  {
+   "objectID": 18020000003,
+   "name": "Vector冲锋枪",
+   "category": "冲锋枪",
+   "price": 119935,
+   "priceM": 156440,
+   "slotCount": 18,
+   "optionCount": 175
+  },
+  {
+   "objectID": 18020000004,
+   "name": "UZI冲锋枪",
+   "category": "冲锋枪",
+   "price": 12066,
+   "priceM": 12066,
+   "slotCount": 10,
+   "optionCount": 108
+  },
+  {
+   "objectID": 18020000005,
+   "name": "野牛冲锋枪",
+   "category": "冲锋枪",
+   "price": 12104,
+   "priceM": 12101,
+   "slotCount": 16,
+   "optionCount": 130
+  },
+  {
+   "objectID": 18020000006,
+   "name": "SMG-45冲锋枪",
+   "category": "冲锋枪",
+   "price": 53331,
+   "priceM": 80781,
+   "slotCount": 19,
+   "optionCount": 179
+  },
+  {
+   "objectID": 18020000008,
+   "name": "SR-3M紧凑突击步枪",
+   "category": "冲锋枪",
+   "price": 115083,
+   "priceM": 124173,
+   "slotCount": 19,
+   "optionCount": 183
+  },
+  {
+   "objectID": 18020000009,
+   "name": "勇士冲锋枪",
+   "category": "冲锋枪",
+   "price": 50235,
+   "priceM": 59385,
+   "slotCount": 19,
+   "optionCount": 187
+  },
+  {
+   "objectID": 18020000010,
+   "name": "MP7冲锋枪",
+   "category": "冲锋枪",
+   "price": 146010,
+   "priceM": 161655,
+   "slotCount": 17,
+   "optionCount": 158
+  },
+  {
+   "objectID": 18020000011,
+   "name": "QCQ171冲锋枪",
+   "category": "冲锋枪",
+   "price": 87813,
+   "priceM": 102963,
+   "slotCount": 20,
+   "optionCount": 186
+  },
+  {
+   "objectID": 18020000012,
+   "name": "MK4冲锋枪",
+   "category": "冲锋枪",
+   "price": 150908,
+   "priceM": 130088,
+   "slotCount": 19,
+   "optionCount": 174
+  },
+  {
+   "objectID": 18020000046,
+   "name": "汤姆逊冲锋枪",
+   "category": "冲锋枪",
+   "price": 51655,
+   "priceM": 68375,
+   "slotCount": 19,
+   "optionCount": 132
+  },
+  {
+   "objectID": 18030000001,
+   "name": "M1014霰弹枪",
+   "category": "霰弹枪",
+   "price": 26588,
+   "priceM": 26588,
+   "slotCount": 10,
+   "optionCount": 110
+  },
+  {
+   "objectID": 18030000002,
+   "name": "S12K霰弹枪",
+   "category": "霰弹枪",
+   "price": 35755,
+   "priceM": 42155,
+   "slotCount": 18,
+   "optionCount": 168
+  },
+  {
+   "objectID": 18030000004,
+   "name": "M870霰弹枪",
+   "category": "霰弹枪",
+   "price": 4800,
+   "priceM": 5000,
+   "slotCount": 10,
+   "optionCount": 89
+  },
+  {
+   "objectID": 18030000005,
+   "name": "725双管霰弹枪",
+   "category": "霰弹枪",
+   "price": 31915,
+   "priceM": 31915,
+   "slotCount": 10,
+   "optionCount": 93
+  },
+  {
+   "objectID": 18030000006,
+   "name": "FS-12霰弹枪",
+   "category": "霰弹枪",
+   "price": 62370,
+   "priceM": 71820,
+   "slotCount": 11,
+   "optionCount": 90
+  },
+  {
+   "objectID": 18040000001,
+   "name": "PKM通用机枪",
+   "category": "轻机枪",
+   "price": 170233,
+   "priceM": 176313,
+   "slotCount": 17,
+   "optionCount": 169
+  },
+  {
+   "objectID": 18040000002,
+   "name": "M249轻机枪",
+   "category": "轻机枪",
+   "price": 173768,
+   "priceM": 179868,
+   "slotCount": 20,
+   "optionCount": 189
+  },
+  {
+   "objectID": 18040000003,
+   "name": "M250通用机枪",
+   "category": "轻机枪",
+   "price": 213704,
+   "priceM": 213704,
+   "slotCount": 17,
+   "optionCount": 169
+  },
+  {
+   "objectID": 18040000004,
+   "name": "QJB201轻机枪",
+   "category": "轻机枪",
+   "price": 170233,
+   "priceM": 176313,
+   "slotCount": 17,
+   "optionCount": 158
+  },
+  {
+   "objectID": 18050000002,
+   "name": "Mini-14射手步枪",
+   "category": "精确射手步枪",
+   "price": 39668,
+   "priceM": 39093,
+   "slotCount": 17,
+   "optionCount": 169
+  },
+  {
+   "objectID": 18050000003,
+   "name": "VSS射手步枪",
+   "category": "精确射手步枪",
+   "price": 47781,
+   "priceM": 47781,
+   "slotCount": 15,
+   "optionCount": 120
+  },
+  {
+   "objectID": 18050000004,
+   "name": "SVD狙击步枪",
+   "category": "精确射手步枪",
+   "price": 75600,
+   "priceM": 102600,
+   "slotCount": 19,
+   "optionCount": 170
+  },
+  {
+   "objectID": 18050000005,
+   "name": "M14射手步枪",
+   "category": "精确射手步枪",
+   "price": 105475,
+   "priceM": 131850,
+   "slotCount": 23,
+   "optionCount": 194
+  },
+  {
+   "objectID": 18050000006,
+   "name": "SKS射手步枪",
+   "category": "精确射手步枪",
+   "price": 40590,
+   "priceM": 48510,
+   "slotCount": 15,
+   "optionCount": 153
+  },
+  {
+   "objectID": 18050000007,
+   "name": "SR-25射手步枪",
+   "category": "精确射手步枪",
+   "price": 161318,
+   "priceM": 187343,
+   "slotCount": 20,
+   "optionCount": 178
+  },
+  {
+   "objectID": 18050000008,
+   "name": "SR9射手步枪",
+   "category": "精确射手步枪",
+   "price": 11250,
+   "priceM": 10800,
+   "slotCount": 16,
+   "optionCount": 143
+  },
+  {
+   "objectID": 18050000031,
+   "name": "PSG-1射手步枪",
+   "category": "精确射手步枪",
+   "price": 72900,
+   "priceM": 94500,
+   "slotCount": 18,
+   "optionCount": 160
+  },
+  {
+   "objectID": 18050000032,
+   "name": "杠杆式步枪",
+   "category": "精确射手步枪",
+   "price": 43436,
+   "priceM": 44055,
+   "slotCount": 13,
+   "optionCount": 118
+  },
+  {
+   "objectID": 18050000033,
+   "name": "SVCH精确射手步枪",
+   "category": "精确射手步枪",
+   "price": 62423,
+   "priceM": 62423,
+   "slotCount": 21,
+   "optionCount": 190
+  },
+  {
+   "objectID": 18060000007,
+   "name": "SV-98狙击步枪",
+   "category": "狙击步枪",
+   "price": 51655,
+   "priceM": 66000,
+   "slotCount": 10,
+   "optionCount": 97
+  },
+  {
+   "objectID": 18060000008,
+   "name": "R93狙击步枪",
+   "category": "狙击步枪",
+   "price": 69000,
+   "priceM": 111000,
+   "slotCount": 13,
+   "optionCount": 113
+  },
+  {
+   "objectID": 18060000009,
+   "name": "M700狙击步枪",
+   "category": "狙击步枪",
+   "price": 72000,
+   "priceM": 102000,
+   "slotCount": 20,
+   "optionCount": 155
+  },
+  {
+   "objectID": 18060000011,
+   "name": "AWM狙击步枪",
+   "category": "狙击步枪",
+   "price": 660339,
+   "priceM": 690019,
+   "slotCount": 13,
+   "optionCount": 85
+  },
+  {
+   "objectID": 18060000033,
+   "name": "M82狙击步枪",
+   "category": "狙击步枪",
+   "price": 140939,
+   "priceM": 163199,
+   "slotCount": 14,
+   "optionCount": 101
+  },
+  {
+   "objectID": 18070000002,
+   "name": "QSZ92G",
+   "category": "手枪",
+   "price": 4800,
+   "priceM": 4800,
+   "slotCount": 4,
+   "optionCount": 14
+  },
+  {
+   "objectID": 18070000003,
+   "name": ".357左轮",
+   "category": "手枪",
+   "price": 9720,
+   "priceM": 13900,
+   "slotCount": 12,
+   "optionCount": 110
+  },
+  {
+   "objectID": 18070000004,
+   "name": "沙漠之鹰",
+   "category": "手枪",
+   "price": 8490,
+   "priceM": 12760,
+   "slotCount": 6,
+   "optionCount": 28
+  },
+  {
+   "objectID": 18070000005,
+   "name": "G18",
+   "category": "手枪",
+   "price": 19395,
+   "priceM": 19112,
+   "slotCount": 6,
+   "optionCount": 19
+  },
+  {
+   "objectID": 18070000006,
+   "name": "93R",
+   "category": "手枪",
+   "price": 15637,
+   "priceM": 15885,
+   "slotCount": 8,
+   "optionCount": 32
+  },
+  {
+   "objectID": 18070000010,
+   "name": "G17",
+   "category": "手枪",
+   "price": 5000,
+   "priceM": 4800,
+   "slotCount": 6,
+   "optionCount": 20
+  },
+  {
+   "objectID": 18070000033,
+   "name": "M1911",
+   "category": "手枪",
+   "price": 7880,
+   "priceM": 9100,
+   "slotCount": 8,
+   "optionCount": 19
+  },
+  {
+   "objectID": 18150000001,
+   "name": "复合弓",
+   "category": "特殊武器",
+   "price": 87000,
+   "priceM": 111000,
+   "slotCount": 7,
+   "optionCount": 11
+  }
+ ]
+}

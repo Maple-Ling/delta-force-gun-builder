@@ -1,0 +1,2714 @@
+{
+ "objectID": 18070000006,
+ "name": "93R",
+ "category": "手枪",
+ "price": 14801,
+ "priceM": 19735,
+ "attrs": {
+  "基础伤害": 34,
+  "优势射程": 22,
+  "后坐力控制": 44,
+  "操控速度": 67,
+  "武器稳定性": 38,
+  "腰际射击精度": 78,
+  "护甲伤害": 32,
+  "射速": 508,
+  "弹匣容量": 12,
+  "枪口初速": 400,
+  "开火模式": "连发",
+  "口径": "ammo9x19"
+ },
+ "priceDate": "2026-10-10",
+ "priceMarketVersion": "2026-10-04T13:05:22.053556Z",
+ "slots": {
+  "1": {
+   "name": "后握把",
+   "options": [
+    {
+     "objectID": 13030000131,
+     "name": "M9黑色均衡后握",
+     "price": 7328,
+     "priceM": 10764,
+     "recoil": 3,
+     "control": 3,
+     "pro": [
+      "后坐力控制+3",
+      "操控速度+3"
+     ],
+     "tune": {
+      "thickness": {
+       "name": "厚度",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "开镜时间",
+        "移动摇摆"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "垂直后坐",
+        "水平后坐",
+        "呼吸稳定"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13030000132,
+     "name": "M9木色稳定后握",
+     "price": 9864,
+     "priceM": 10533,
+     "recoil": 4,
+     "stable": 2,
+     "pro": [
+      "后坐力控制+4",
+      "据枪稳定性+2"
+     ],
+     "tune": {
+      "thickness": {
+       "name": "厚度",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "开镜时间",
+        "移动摇摆"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "垂直后坐",
+        "水平后坐",
+        "呼吸稳定"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13030000133,
+     "name": "M9肉色操控后握",
+     "price": 7297,
+     "priceM": 10744,
+     "recoil": 2,
+     "control": 4,
+     "pro": [
+      "后坐力控制+2",
+      "操控速度+4"
+     ],
+     "tune": {
+      "thickness": {
+       "name": "厚度",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "开镜时间",
+        "移动摇摆"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "垂直后坐",
+        "水平后坐",
+        "呼吸稳定"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "2": {
+   "name": "枪管",
+   "options": [
+    {
+     "objectID": 13020000464,
+     "name": "93R实用长枪管",
+     "price": 2753,
+     "priceM": 3043,
+     "recoil": 6,
+     "control": -5,
+     "stable": 3,
+     "hip": -12,
+     "rangePct": 18,
+     "pro": [
+      "有效射程与枪口初速+18%",
+      "后坐力控制+6",
+      "据枪稳定性+3"
+     ],
+     "con": [
+      "操控速度-5",
+      "腰际射击精度-12"
+     ],
+     "tune": {
+      "length": {
+       "name": "长度",
+       "min": -10,
+       "max": 10,
+       "step": 0.2,
+       "default": 0,
+       "affects": [
+        "枪口初速",
+        "开镜时间"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "开火抖动",
+        "开镜移速",
+        "开火回弹"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13020000465,
+     "name": "93R实用重枪管",
+     "price": 3764,
+     "priceM": 3907,
+     "recoil": 3,
+     "rangePct": 6,
+     "pro": [
+      "有效射程与枪口初速+6%",
+      "后坐力控制+3"
+     ],
+     "tune": {
+      "length": {
+       "name": "长度",
+       "min": -10,
+       "max": 10,
+       "step": 0.2,
+       "default": 0,
+       "affects": [
+        "枪口初速",
+        "开镜时间"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "开火抖动",
+        "开镜移速",
+        "开火回弹"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13020000466,
+     "name": "93R实用轻枪管",
+     "price": 2794,
+     "priceM": 3041,
+     "recoil": 2,
+     "control": 6,
+     "stable": -6,
+     "hip": 8,
+     "pro": [
+      "后坐力控制+2",
+      "操控速度+6",
+      "腰际射击精度+8"
+     ],
+     "con": [
+      "据枪稳定性-6"
+     ],
+     "tune": {
+      "length": {
+       "name": "长度",
+       "min": -10,
+       "max": 10,
+       "step": 0.2,
+       "default": 0,
+       "affects": [
+        "枪口初速",
+        "开镜时间"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "开火抖动",
+        "开镜移速",
+        "开火回弹"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13020000467,
+     "name": "93R远射超长枪管",
+     "price": 7586,
+     "priceM": 11668,
+     "recoil": 9,
+     "control": -7,
+     "stable": 4,
+     "hip": -12,
+     "rangePct": 30,
+     "pro": [
+      "有效射程与枪口初速+30%",
+      "后坐力控制+9",
+      "据枪稳定性+4"
+     ],
+     "con": [
+      "操控速度-7",
+      "腰际射击精度-12"
+     ],
+     "tune": {
+      "length": {
+       "name": "长度",
+       "min": -10,
+       "max": 10,
+       "step": 0.2,
+       "default": 0,
+       "affects": [
+        "枪口初速",
+        "开镜时间"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "开火抖动",
+        "开镜移速",
+        "开火回弹"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13020000508,
+     "name": "93R战术枪管",
+     "price": 7844,
+     "priceM": 8018,
+     "recoil": 4,
+     "control": 8,
+     "stable": -6,
+     "hip": 8,
+     "pro": [
+      "后坐力控制+4",
+      "操控速度+8",
+      "腰际射击精度+8"
+     ],
+     "con": [
+      "据枪稳定性-6"
+     ],
+     "tune": {
+      "length": {
+       "name": "长度",
+       "min": -10,
+       "max": 10,
+       "step": 0.2,
+       "default": 0,
+       "affects": [
+        "枪口初速",
+        "开镜时间"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "开火抖动",
+        "开镜移速",
+        "开火回弹"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "4": {
+   "name": "护木",
+   "options": [
+    {
+     "objectID": 13050000427,
+     "name": "HVK鼬鼠冲锋枪套件",
+     "price": 56902,
+     "priceM": 71482,
+     "recoil": 5,
+     "control": 4,
+     "stable": 3,
+     "hip": -8,
+     "pro": [
+      "将开火模式转换为全自动模式",
+      "有效射程与枪口初速",
+      "后坐力控制",
+      "操控速度",
+      "据枪稳定性"
+     ],
+     "con": [
+      "腰际射击精度-8"
+     ],
+     "deep": {
+      "射击间隔": {
+       "Mult_C": 0.559
+      },
+      "射击冷却": {
+       "Mult_C": 0.559
+      },
+      "开火随机抖动": {
+       "Mult_C": 0.9
+      },
+      "开火回弹稳定": {
+       "Mult_C": 0.9
+      }
+     },
+     "tune": {
+      "thickness": {
+       "name": "厚度",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "开镜时间",
+        "移动摇摆"
+       ]
+      },
+      "weight": {
+       "name": "配重",
+       "min": -50,
+       "max": 50,
+       "step": 1,
+       "default": 0,
+       "affects": [
+        "垂直后坐",
+        "水平后坐",
+        "呼吸稳定"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "5": {
+   "name": "弹匣",
+   "options": [
+    {
+     "objectID": 13120000298,
+     "name": "93R 18发弹匣",
+     "price": 4692,
+     "priceM": 4916,
+     "control": -4,
+     "mag": 18,
+     "pro": [
+      "18 发容弹量"
+     ],
+     "con": [
+      "操控速度-4",
+      "换弹时间惩罚"
+     ],
+     "deep": {
+      "弹匣容量": {
+       "Initial": 18
+      },
+      "换弹时间": {
+       "Mult_A": 0.1
+      }
+     }
+    },
+    {
+     "objectID": 13120000299,
+     "name": "93R 24发弹匣",
+     "price": 6437,
+     "priceM": 7367,
+     "control": -6,
+     "mag": 24,
+     "pro": [
+      "24 发容弹量"
+     ],
+     "con": [
+      "操控速度-6",
+      "换弹时间惩罚"
+     ],
+     "deep": {
+      "弹匣容量": {
+       "Initial": 24
+      },
+      "换弹时间": {
+       "Mult_A": 0.2
+      }
+     }
+    }
+   ]
+  },
+  "11": {
+   "name": "瞄准镜",
+   "options": [
+    {
+     "objectID": 13110000040,
+     "name": "全息瞄准镜",
+     "price": 4285,
+     "priceM": 5658,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000042,
+     "name": "俄式准直二倍瞄准镜",
+     "price": 11609,
+     "priceM": 17885,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000043,
+     "name": "全景红点瞄准镜",
+     "price": 28256,
+     "priceM": 39079,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000044,
+     "name": "XRO快速反应瞄准镜",
+     "price": 12777,
+     "priceM": 13313,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000046,
+     "name": "反射式瞄准镜",
+     "price": 5354,
+     "priceM": 5665,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000051,
+     "name": "HAMR组合瞄准镜",
+     "price": 20235,
+     "priceM": 28858,
+     "control": -6,
+     "pro": [
+      "中等倍率光学放大视野",
+      "多倍率可调瞄准镜"
+     ],
+     "con": [
+      "操控速度-6"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000053,
+     "name": "XCOG突击3.5倍瞄准镜",
+     "price": 49299,
+     "priceM": 56221,
+     "control": -4,
+     "pro": [
+      "中等倍率光学放大视野"
+     ],
+     "con": [
+      "操控速度-4"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000061,
+     "name": "okp-7反射瞄准镜",
+     "price": 6802,
+     "priceM": 7712,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000062,
+     "name": "微型红点瞄准镜",
+     "price": 12770,
+     "priceM": 13327,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000063,
+     "name": "战斗红点瞄准镜",
+     "price": 12814,
+     "priceM": 13329,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000064,
+     "name": "Cobra准直式瞄准镜",
+     "price": 14277,
+     "priceM": 20523,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000065,
+     "name": "全息二型瞄准镜",
+     "price": 4324,
+     "priceM": 5392,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000066,
+     "name": "先进热融合全息瞄准镜",
+     "price": 48901,
+     "priceM": 56102,
+     "control": -2,
+     "stable": -2,
+     "pro": [
+      "清晰镜内视野",
+      "清晰热成像视野"
+     ],
+     "con": [
+      "操控速度-2",
+      "据枪稳定性-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000067,
+     "name": "先进白热成像战斗瞄准镜",
+     "price": 126811,
+     "priceM": 149728,
+     "control": -8,
+     "stable": -2,
+     "pro": [
+      "中等倍率光学放大视野",
+      "清晰热成像视野"
+     ],
+     "con": [
+      "操控速度-8",
+      "据枪稳定性-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000072,
+     "name": "1p-29俄制3倍瞄准镜",
+     "price": 18111,
+     "priceM": 20565,
+     "control": -4,
+     "pro": [
+      "中等倍率光学放大视野"
+     ],
+     "con": [
+      "操控速度-4"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000073,
+     "name": "视点3倍瞄准镜",
+     "price": 54300,
+     "priceM": 60555,
+     "control": -4,
+     "pro": [
+      "中等倍率光学放大视野"
+     ],
+     "con": [
+      "操控速度-4"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000085,
+     "name": "AP5000反射式瞄准镜",
+     "price": 5352,
+     "priceM": 5668,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000087,
+     "name": "Osight微型瞄准镜",
+     "price": 19441,
+     "priceM": 33927,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000093,
+     "name": "棱镜通用二倍光学瞄具",
+     "price": 60555,
+     "priceM": 60478,
+     "control": -4,
+     "stable": 3,
+     "pro": [
+      "据枪稳定性+3",
+      "中等倍率光学放大视野"
+     ],
+     "con": [
+      "操控速度-4"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000098,
+     "name": "UHX全息瞄准镜",
+     "price": 12346,
+     "priceM": 12895,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000102,
+     "name": "VMX无框瞄具",
+     "price": 62881,
+     "priceM": 77864,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13210000012,
+     "name": "微型瞄具增高架",
+     "price": 20363,
+     "priceM": 25285,
+     "control": 2,
+     "pro": [
+      "操控速度+2"
+     ],
+     "con": [
+      "开火时枪身稳定性"
+     ],
+     "deep": {
+      "开火随机抖动": {
+       "Mult_C": 1.04
+      },
+      "开火回弹稳定": {
+       "Mult_C": 1.04
+      },
+      "水平视野抖动": {
+       "Mult_C": 1.04
+      },
+      "垂直视野抖动": {
+       "Mult_C": 1.04
+      }
+     }
+    },
+    {
+     "objectID": 13210000013,
+     "name": "多用途战术增高架",
+     "price": 24075,
+     "priceM": 24635,
+     "control": 2,
+     "pro": [
+      "操控速度+2"
+     ],
+     "con": [
+      "开火时枪身稳定性"
+     ],
+     "deep": {
+      "开火随机抖动": {
+       "Mult_C": 1.04
+      },
+      "开火回弹稳定": {
+       "Mult_C": 1.04
+      },
+      "水平视野抖动": {
+       "Mult_C": 1.04
+      },
+      "垂直视野抖动": {
+       "Mult_C": 1.04
+      }
+     }
+    },
+    {
+     "objectID": 13210000014,
+     "name": "MEO微型瞄具增高架",
+     "price": 9836,
+     "priceM": 11054,
+     "control": -1,
+     "stable": 2,
+     "pro": [
+      "据枪稳定性+2"
+     ],
+     "con": [
+      "操控速度-1"
+     ]
+    }
+   ]
+  },
+  "18": {
+   "name": "下导轨",
+   "options": [
+    {
+     "objectID": 13160000005,
+     "name": "PEQ-2红色激光镭指",
+     "price": 25402,
+     "priceM": 27781,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    },
+    {
+     "objectID": 13160000006,
+     "name": "LA-3C绿色激光镭指",
+     "price": 24649,
+     "priceM": 30870,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    },
+    {
+     "objectID": 13160000007,
+     "name": "耀斑战术手电",
+     "price": 30239,
+     "priceM": 37497,
+     "control": -1,
+     "pro": [
+      "战术手电照明范围：低",
+      "主动爆闪致盲"
+     ],
+     "con": [
+      "操控速度-1"
+     ]
+    },
+    {
+     "objectID": 13160000008,
+     "name": "实用枪灯",
+     "price": 8219,
+     "priceM": 10050,
+     "control": -1,
+     "pro": [
+      "战术手电照明范围：中"
+     ],
+     "con": [
+      "操控速度-1"
+     ]
+    },
+    {
+     "objectID": 13160000009,
+     "name": "PERST-7蓝色激光镭指",
+     "price": 26564,
+     "priceM": 31757,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    },
+    {
+     "objectID": 13160000010,
+     "name": "DBAL-X2紫色激光镭指",
+     "price": 28216,
+     "priceM": 34520,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    },
+    {
+     "objectID": 13160000014,
+     "name": "OLIGHT Baldr Pro R多功能手电",
+     "price": 29933,
+     "priceM": 39601,
+     "control": -5,
+     "hip": -8,
+     "pro": [
+      "战术手电照明范围：中",
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度",
+      "腰际射击精度"
+     ]
+    },
+    {
+     "objectID": 13160000015,
+     "name": "下挂手枪灯",
+     "price": 10048,
+     "priceM": 10799,
+     "control": -1,
+     "pro": [
+      "战术手电照明范围：中"
+     ],
+     "con": [
+      "操控速度-1"
+     ]
+    },
+    {
+     "objectID": 13160000018,
+     "name": "OLIGHT WARRIOR 3S战术手电",
+     "price": 79580,
+     "priceM": 92934,
+     "pro": [
+      "主动爆闪致盲",
+      "战术手电照明范围：中"
+     ]
+    },
+    {
+     "objectID": 13160000020,
+     "name": "JAD下挂激光",
+     "price": 20853,
+     "priceM": 57560,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    }
+   ]
+  },
+  "6": {
+   "name": "枪口",
+   "options": [
+    {
+     "objectID": 13130000172,
+     "name": "冲锋枪回声消音器",
+     "price": 49160,
+     "priceM": 51461,
+     "recoil": 5,
+     "control": -6,
+     "stable": 2,
+     "hip": -12,
+     "rangePct": 30,
+     "pro": [
+      "有效射程与枪口初速+30%",
+      "后坐力控制+5",
+      "据枪稳定性+2",
+      "枪声抑制程度：弱"
+     ],
+     "con": [
+      "操控速度-6",
+      "腰际射击精度-12"
+     ],
+     "deep": {
+      "有效射程": {
+       "Mult_C": 0.7
+      }
+     }
+    },
+    {
+     "objectID": 13130000192,
+     "name": "实用手枪消焰器",
+     "price": 3380,
+     "priceM": 6107,
+     "recoil": 3,
+     "pro": [
+      "后坐力控制+3",
+      "枪口火光抑制"
+     ]
+    },
+    {
+     "objectID": 13130000193,
+     "name": "精英手枪制退器",
+     "price": 10615,
+     "priceM": 13877,
+     "control": -3,
+     "pro": [
+      "垂直后坐力控制",
+      "开火时垂直武器稳定性",
+      "开火时垂直视野稳定性"
+     ],
+     "con": [
+      "操控速度-3"
+     ],
+     "deep": {
+      "枪口上跳V": {
+       "Mult_C": 0.88
+      },
+      "垂直后坐": {
+       "Mult_A": -0.24
+      },
+      "垂直视野抖动": {
+       "Mult_C": 0.76
+      }
+     }
+    },
+    {
+     "objectID": 13130000195,
+     "name": "净化手枪消音器",
+     "price": 9770,
+     "priceM": 13866,
+     "control": -8,
+     "stable": -4,
+     "pro": [
+      "枪声抑制程度：高"
+     ],
+     "con": [
+      "操控速度-8",
+      "据枪稳定性-4"
+     ],
+     "deep": {
+      "有效射程": {
+       "Mult_C": 0.5
+      }
+     }
+    }
+   ]
+  },
+  "41": {
+   "name": "增高座瞄具",
+   "options": [
+    {
+     "objectID": 13110000043,
+     "name": "全景红点瞄准镜",
+     "price": 28256,
+     "priceM": 39079,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000044,
+     "name": "XRO快速反应瞄准镜",
+     "price": 12777,
+     "priceM": 13313,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000062,
+     "name": "微型红点瞄准镜",
+     "price": 12770,
+     "priceM": 13327,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000063,
+     "name": "战斗红点瞄准镜",
+     "price": 12814,
+     "priceM": 13329,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000087,
+     "name": "Osight微型瞄准镜",
+     "price": 19441,
+     "priceM": 33927,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000102,
+     "name": "VMX无框瞄具",
+     "price": 62881,
+     "priceM": 77864,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "77": {
+   "name": "枪口",
+   "options": []
+  },
+  "40": {
+   "name": "上副瞄具",
+   "options": []
+  },
+  "14": {
+   "name": "战术设备",
+   "options": [
+    {
+     "objectID": 13160000005,
+     "name": "PEQ-2红色激光镭指",
+     "price": 25402,
+     "priceM": 27781,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    },
+    {
+     "objectID": 13160000006,
+     "name": "LA-3C绿色激光镭指",
+     "price": 24649,
+     "priceM": 30870,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    },
+    {
+     "objectID": 13160000009,
+     "name": "PERST-7蓝色激光镭指",
+     "price": 26564,
+     "priceM": 31757,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    },
+    {
+     "objectID": 13160000010,
+     "name": "DBAL-X2紫色激光镭指",
+     "price": 28216,
+     "priceM": 34520,
+     "control": -4,
+     "pro": [
+      "操控速度",
+      "腰际射击精度",
+      "允许战术据枪姿态"
+     ],
+     "con": [
+      "激光镭射开启时敌人可见",
+      "操控速度"
+     ]
+    }
+   ]
+  },
+  "50": {
+   "name": "增高座瞄具",
+   "options": [
+    {
+     "objectID": 13110000040,
+     "name": "全息瞄准镜",
+     "price": 4285,
+     "priceM": 5658,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000042,
+     "name": "俄式准直二倍瞄准镜",
+     "price": 11609,
+     "priceM": 17885,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000043,
+     "name": "全景红点瞄准镜",
+     "price": 28256,
+     "priceM": 39079,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000044,
+     "name": "XRO快速反应瞄准镜",
+     "price": 12777,
+     "priceM": 13313,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000046,
+     "name": "反射式瞄准镜",
+     "price": 5354,
+     "priceM": 5665,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000061,
+     "name": "okp-7反射瞄准镜",
+     "price": 6802,
+     "priceM": 7712,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000062,
+     "name": "微型红点瞄准镜",
+     "price": 12770,
+     "priceM": 13327,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000063,
+     "name": "战斗红点瞄准镜",
+     "price": 12814,
+     "priceM": 13329,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000064,
+     "name": "Cobra准直式瞄准镜",
+     "price": 14277,
+     "priceM": 20523,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000065,
+     "name": "全息二型瞄准镜",
+     "price": 4324,
+     "priceM": 5392,
+     "control": -2,
+     "pro": [
+      "红点镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000066,
+     "name": "先进热融合全息瞄准镜",
+     "price": 48901,
+     "priceM": 56102,
+     "control": -2,
+     "stable": -2,
+     "pro": [
+      "清晰镜内视野",
+      "清晰热成像视野"
+     ],
+     "con": [
+      "操控速度-2",
+      "据枪稳定性-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.5,
+       "max": 0.5,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000087,
+     "name": "Osight微型瞄准镜",
+     "price": 19441,
+     "priceM": 33927,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000098,
+     "name": "UHX全息瞄准镜",
+     "price": 12346,
+     "priceM": 12895,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13110000102,
+     "name": "VMX无框瞄具",
+     "price": 62881,
+     "priceM": 77864,
+     "control": -2,
+     "pro": [
+      "清晰镜内视野"
+     ],
+     "con": [
+      "操控速度-2"
+     ],
+     "tune": {
+      "eyeRelief": {
+       "name": "瞳距",
+       "min": -20,
+       "max": 20,
+       "step": 0.4,
+       "default": 0,
+       "affects": [
+        "镜内视野距离"
+       ]
+      },
+      "zoom": {
+       "name": "缩放倍率",
+       "min": -0.25,
+       "max": 0.25,
+       "step": 0.05,
+       "default": 0,
+       "affects": [
+        "缩放倍率"
+       ]
+      }
+     }
+    },
+    {
+     "objectID": 13210000012,
+     "name": "微型瞄具增高架",
+     "price": 20363,
+     "priceM": 25285,
+     "control": 2,
+     "pro": [
+      "操控速度+2"
+     ],
+     "con": [
+      "开火时枪身稳定性"
+     ],
+     "deep": {
+      "开火随机抖动": {
+       "Mult_C": 1.04
+      },
+      "开火回弹稳定": {
+       "Mult_C": 1.04
+      },
+      "水平视野抖动": {
+       "Mult_C": 1.04
+      },
+      "垂直视野抖动": {
+       "Mult_C": 1.04
+      }
+     }
+    },
+    {
+     "objectID": 13210000014,
+     "name": "MEO微型瞄具增高架",
+     "price": 9836,
+     "priceM": 11054,
+     "control": -1,
+     "stable": 2,
+     "pro": [
+      "据枪稳定性+2"
+     ],
+     "con": [
+      "操控速度-1"
+     ]
+    }
+   ]
+  }
+ },
+ "extraOccupancy": {
+  "13050000427": {
+   "occupiedSocketIds": [
+    2,
+    6,
+    11,
+    18,
+    5
+   ]
+  }
+ },
+ "_meta": {
+  "source": "dfttk build + 官方方案补强",
+  "officialSlotCount": 9,
+  "dfttkSlotCount": 8,
+  "strengthened": {
+   "11": [
+    "13210000012"
+   ]
+  },
+  "officialSlotsMissingData": [
+   "14",
+   "50"
+  ],
+  "extraSlotsBeyondOfficial": [
+   "6"
+  ]
+ },
+ "unlock": {
+  "selfSlots": [
+   "1",
+   "2",
+   "4",
+   "5",
+   "11",
+   "18",
+   "22",
+   "66",
+   "72"
+  ],
+  "providers": {
+   "13020000463": {
+    "6": [
+     "13130000172",
+     "13130000192",
+     "13130000193",
+     "13130000194",
+     "13130000195"
+    ]
+   },
+   "13020000464": {
+    "6": [
+     "13130000172",
+     "13130000192",
+     "13130000193",
+     "13130000194",
+     "13130000195"
+    ]
+   },
+   "13020000465": {
+    "6": [
+     "13130000172",
+     "13130000192",
+     "13130000193",
+     "13130000194",
+     "13130000195"
+    ]
+   },
+   "13020000466": {
+    "6": [
+     "13130000172",
+     "13130000192",
+     "13130000193",
+     "13130000194",
+     "13130000195"
+    ]
+   },
+   "13020000467": {
+    "6": [
+     "13130000172",
+     "13130000192",
+     "13130000193",
+     "13130000194",
+     "13130000195"
+    ]
+   },
+   "13020000508": {
+    "6": [
+     "13130000172",
+     "13130000192",
+     "13130000193",
+     "13130000194",
+     "13130000195"
+    ]
+   },
+   "13050000427": {
+    "11": [
+     "13110000040",
+     "13110000042",
+     "13110000043",
+     "13110000044",
+     "13110000046",
+     "13110000051",
+     "13110000053",
+     "13110000061",
+     "13110000062",
+     "13110000063",
+     "13110000064",
+     "13110000065",
+     "13110000066",
+     "13110000067",
+     "13110000072",
+     "13110000073",
+     "13110000085",
+     "13110000087",
+     "13110000093",
+     "13110000098",
+     "13210000012",
+     "13210000013",
+     "13210000014"
+    ],
+    "77": [
+     "13130000236"
+    ]
+   },
+   "13110000051": {
+    "40": [
+     "13110000060"
+    ]
+   },
+   "13130000236": {
+    "18": [
+     "13160000005",
+     "13160000006",
+     "13160000007",
+     "13160000008",
+     "13160000009",
+     "13160000010",
+     "13160000014",
+     "13160000018",
+     "13160000020"
+    ]
+   },
+   "13210000012": {
+    "41": [
+     "13110000043",
+     "13110000044",
+     "13110000062",
+     "13110000063",
+     "13110000087",
+     "13110000102"
+    ]
+   },
+   "13210000013": {
+    "14": [
+     "13160000005",
+     "13160000006",
+     "13160000009",
+     "13160000010"
+    ],
+    "50": [
+     "13110000040",
+     "13110000042",
+     "13110000043",
+     "13110000044",
+     "13110000046",
+     "13110000061",
+     "13110000062",
+     "13110000063",
+     "13110000064",
+     "13110000065",
+     "13110000066",
+     "13110000087",
+     "13110000098",
+     "13110000102",
+     "13210000012",
+     "13210000014"
+    ]
+   },
+   "13210000014": {
+    "11": [
+     "13110000043",
+     "13110000044",
+     "13110000062",
+     "13110000063",
+     "13110000087",
+     "13110000102"
+    ]
+   },
+   "18070000006": {
+    "1": [
+     "13030000131",
+     "13030000132",
+     "13030000133",
+     "13030000152"
+    ],
+    "2": [
+     "13020000463",
+     "13020000464",
+     "13020000465",
+     "13020000466",
+     "13020000467",
+     "13020000508"
+    ],
+    "4": [
+     "13050000427"
+    ],
+    "5": [
+     "13120000297",
+     "13120000298",
+     "13120000299"
+    ],
+    "11": [
+     "13110000043",
+     "13110000044",
+     "13110000062",
+     "13110000063",
+     "13110000087",
+     "13110000102"
+    ],
+    "18": [
+     "13160000008",
+     "13160000014",
+     "13160000015",
+     "13160000020"
+    ],
+    "22": [
+     "13200000011"
+    ],
+    "66": [
+     "13120000387"
+    ],
+    "72": [
+     "13020000617"
+    ]
+   }
+  },
+  "forced": [
+   {
+    "trigger": "13050000427",
+    "slot": "66",
+    "item": "13120000387"
+   },
+   {
+    "trigger": "13050000427",
+    "slot": "72",
+    "item": "13020000617"
+   }
+  ],
+  "always": [
+   {
+    "slot": "1",
+    "item": "13030000152",
+    "cond": {
+     "type": "always"
+    }
+   },
+   {
+    "slot": "2",
+    "item": "13020000463",
+    "cond": {
+     "type": "always"
+    }
+   },
+   {
+    "slot": "5",
+    "item": "13120000297",
+    "cond": {
+     "type": "always"
+    }
+   },
+   {
+    "slot": "77",
+    "item": "13130000236",
+    "cond": {
+     "type": "anyMounted",
+     "itemIds": [
+      "13050000427"
+     ]
+    }
+   },
+   {
+    "slot": "40",
+    "item": "13110000060",
+    "cond": {
+     "type": "anyMounted",
+     "itemIds": [
+      "13110000051"
+     ]
+    }
+   }
+  ]
+ },
+ "_deepBase": {
+  "弹匣容量": 12,
+  "备弹": 75,
+  "有效射程": 300,
+  "开镜时间": 244,
+  "收镜时间": 242,
+  "换弹": 2.1,
+  "空仓换弹": 2.3,
+  "切枪": 0.2,
+  "收枪": 0.3,
+  "冲刺转开火": 79,
+  "行走速度": 3.6524,
+  "冲刺速度": 5.9,
+  "开镜移速": 2.775824,
+  "静步速度": 1.4609999999999999,
+  "腰射散布": 1.9292,
+  "腰射最大散布": 4.8,
+  "开镜散布": 0,
+  "开镜最大散布": 180,
+  "呼吸幅度": 0.42,
+  "屏息时长": 20,
+  "呼吸恢复": 17,
+  "受击摇摆": 1,
+  "受击镜头": 1.3,
+  "移动摇摆": 1.035,
+  "垂直后坐": 1,
+  "水平后坐": 1,
+  "单发垂直后坐": 1,
+  "单发水平后坐": 1,
+  "随机上跳": 1,
+  "回弹上跳": 1
+ },
+ "_tuneInfo": {
+  "note": "精校只影响底层参数（垂直/水平后坐、开火稳定、开镜时间等），不影响显示属性"
+ },
+ "ballistics": {
+  "kind": "loop",
+  "shots": 1,
+  "verticalSum": 0,
+  "horizontalSum": 0,
+  "ratio": null,
+  "verticalValues": [
+   0
+  ],
+  "horizontalValues": [
+   0
+  ],
+  "verticalScale": 1,
+  "horizontalScale": 1,
+  "continuous": false,
+  "meanY": null,
+  "meanH": null,
+  "meanYRaw": null,
+  "meanHRaw": null,
+  "spikeY": null,
+  "used": 0
+ }
+}

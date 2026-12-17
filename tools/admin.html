@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数据更新 · 三角洲改枪</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0d1117;color:#c9d1d9;
+       font:14px/1.6 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+  .wrap{max-width:1000px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-size:20px;margin:0 0 6px;display:flex;align-items:center;gap:9px}
+  /* 标题竖条：与主界面视觉统一 */
+  h1::before{content:"";width:4px;height:20px;border-radius:2px;flex:none;
+      background:linear-gradient(180deg,#1f6feb,#3fb950)}
+  .sub{color:#8b949e;font-size:13px;margin-bottom:22px}
+  .card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:18px 20px;margin-bottom:18px}
+  h2{font-size:15px;margin:0 0 14px;color:#e6edf3;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:3px;height:14px;border-radius:1.5px;flex:none;
+      background:#58a6ff;opacity:.85}
+  label{display:block;font-size:13px;color:#8b949e;margin-bottom:6px}
+  input[type=password]{width:100%;max-width:320px;padding:9px 12px;border-radius:6px;
+      border:1px solid #30363d;background:#0d1117;color:#e6edf3;font-size:14px}
+  input[type=text],input[type=number],input[type=time],select{
+      padding:7px 10px;border-radius:6px;border:1px solid #30363d;background:#0d1117;
+      color:#e6edf3;font-size:13.5px;font-family:inherit;height:34px}
+  input[type=time]{width:112px}
+  select:disabled,input:disabled{opacity:.4;cursor:not-allowed}
+  input[type=checkbox]{width:16px;height:16px;accent-color:#1f6feb;cursor:pointer}
+  button{cursor:pointer;padding:9px 18px;border-radius:6px;border:1px solid #30363d;
+      background:#21262d;color:#c9d1d9;font-size:14px;font-family:inherit;
+      transition:border-color .12s,color .12s,background .12s,filter .15s}
+  button:hover:not(:disabled){border-color:#58a6ff;color:#58a6ff}
+  button.primary{background:#1f6feb;border-color:#1f6feb;color:#fff}
+  button.primary:hover:not(:disabled){background:#388bfd;color:#fff}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .hint{color:#8b949e;font-size:12.5px;margin-top:10px}
+  #log{background:#0d1117;border:1px solid #21262d;border-radius:8px;padding:12px 14px;
+      height:340px;overflow:auto;font:12.5px/1.75 ui-monospace,Consolas,monospace;white-space:pre-wrap}
+  #log div{word-break:break-all}
+  .cmd{color:#58a6ff}
+  .ok{color:#3fb950}
+  .err{color:#f85149}
+  .warn{color:#d29922}
+  .info{color:#e6edf3;font-weight:600}
+  .dim{color:#8b949e}
+  .hide{display:none}
+  .clock{font:600 15px/1.4 ui-monospace,Consolas,monospace;color:#3fb950;
+      background:#0d1117;border:1px solid #21262d;border-radius:6px;padding:6px 12px;
+      display:inline-block}
+  #schedList .job:last-child{margin-bottom:0}
+
+  /* ---------- 定时任务卡片（替代旧表格，可多条时间） ---------- */
+  .job{border:1px solid #21262d;border-radius:8px;padding:12px 14px;margin-bottom:12px;
+      background:#161b22}
+  /* 启用态：绿色左边条（与主界面卡片强调条一致） */
+  .job.on{border-color:#238636;background:#0d1a12;
+      box-shadow:inset 3px 0 0 #3fb950}
+  .job-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .job-head .name{font-weight:600;color:#e6edf3;font-size:13.5px}
+  .job-head .sum{color:#8b949e;font-size:12px;flex:1 1 auto}
+  .rule{display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+      padding:8px 0;border-top:1px dashed #21262d}
+  .rule:first-of-type{border-top:0}
+  .rule .lbl{color:#8b949e;font-size:12.5px;min-width:34px;
+      font-variant-numeric:tabular-nums}
+  .rule .next{color:#58a6ff;font-size:12px;margin-left:auto;white-space:nowrap;
+      background:#0d1117;border:1px solid #21262d;border-radius:5px;padding:1px 7px}
+  .rule.del{opacity:.45}
+  .rule.del input,.rule.del select{text-decoration:line-through}
+  .iconbtn{padding:3px 9px;font-size:12.5px;line-height:1.4;border-radius:5px}
+  .iconbtn.rm{color:#f85149;border-color:#4a2225}
+  .iconbtn.rm:hover:not(:disabled){color:#ff7b72;border-color:#f85149}
+  .iconbtn.add{color:#3fb950;border-color:#1f4a2a}
+  .iconbtn.add:hover:not(:disabled){color:#56d364;border-color:#3fb950}
+  .switch{display:inline-flex;align-items:center;gap:7px;cursor:pointer;user-select:none;
+      font-size:13px;color:#8b949e}
+
+  /* ---------- 数据新鲜度 ---------- */
+  .fresh{margin-top:10px;padding:9px 11px;border-radius:7px;background:#0d1117;
+      border:1px solid #21262d;font-size:12px;color:#8b949e;line-height:1.85}
+  .fresh b{color:#e6edf3;font-weight:600}
+  .fresh .ok{color:#3fb950}
+  .fresh .warn2{color:#d29922}
+  .fresh code{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;
+      background:#21262d;padding:1px 5px;border-radius:4px}
+
+  /* ---------- 说明折叠（ⓘ 说明 ▸ / ▾）：与主界面一致 ---------- */
+  .notes{margin-top:12px;border-top:1px dashed #21262d}
+  .notes>summary{cursor:pointer;list-style:none;padding:10px 0 2px;font-size:12.5px;
+      color:#8b949e;display:flex;align-items:center;gap:6px;user-select:none}
+  .notes>summary::-webkit-details-marker{display:none}
+  .notes>summary::before{content:"ⓘ";font-size:13px;color:#58a6ff;opacity:.9}
+  .notes>summary::after{content:"展开";margin-left:auto;font-size:11.5px;
+      color:#58a6ff;opacity:.9}
+  .notes[open]>summary::after{content:"收起"}
+  .notes>summary:hover{color:#e6edf3}
+  .notes-body{padding-top:8px;font-size:12.5px;line-height:1.8;color:#8b949e}
+  .notes-body b{color:#e6edf3;font-weight:600}
+  .notes-body code{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;
+      background:#21262d;padding:1px 5px;border-radius:4px;color:#c9d1d9}
+  .notes-body ul{margin:0;padding-left:18px}
+  .notes-body li{margin:4px 0}
+
+  /* ---------- 更新任务按钮：卡片式，突出主次 ---------- */
+  .jobs{display:grid;gap:10px;margin-bottom:4px;
+      grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+  .jobs button[data-job]{display:flex;flex-direction:column;align-items:flex-start;gap:4px;
+      text-align:left;padding:12px 14px;line-height:1.45;height:auto}
+  .jobs button[data-job] .t{font-weight:600;font-size:13.5px}
+  .jobs button[data-job] .m{font-size:11.5px;color:#8b949e;font-weight:400}
+  .jobs button[data-job].primary .m{color:#dbe7f5}
+
+  /* ---------- 分组块（定时/赛季）：与主界面 pgroup 一致 ---------- */
+  .pgroup{margin-top:20px;padding:14px 16px 16px;border:1px solid #21262d;
+      border-radius:9px;background:#0d1117}
+  .pgroup-h{display:flex;align-items:center;gap:7px;margin-bottom:12px;
+      font-size:12px;font-weight:700;letter-spacing:.06em;color:#8b949e;
+      text-transform:uppercase}
+  .pgroup-h::before{content:"";width:3px;height:11px;border-radius:1.5px;flex:none;
+      background:#58a6ff;opacity:.7}
+  .pgroup-h .cnt{margin-left:auto;font-weight:400;letter-spacing:0;
+      text-transform:none;font-size:11.5px;opacity:.85}
+
+  /* ---------- 进度与日志 ---------- */
+  .barwrap{margin-top:18px;padding-top:16px;border-top:1px dashed #21262d}
+  .bar{height:10px;background:#21262d;border-radius:6px;overflow:hidden;margin:0 0 10px}
+  .bar>i{display:block;height:100%;width:0;
+      background:linear-gradient(90deg,#1f6feb,#3fb950);transition:width .3s}
+  #log{background:#0d1117;border:1px solid #21262d;border-radius:8px;padding:12px 14px;
+      height:340px;overflow:auto;font:12.5px/1.75 ui-monospace,Consolas,monospace;
+      white-space:pre-wrap}
+  #log div{word-break:break-all}
+
+  /* ---------- 响应式：断点与主界面保持一致（700 / 400 / 380） ---------- */
+  @media (max-width:700px){
+    .wrap{padding:16px 12px 44px}
+    h1{font-size:17px}
+    h1::before{height:17px}
+    .card{padding:14px 13px;border-radius:8px}
+    h2{font-size:14px}
+    .sub{font-size:12px;margin-bottom:16px}
+    .row{gap:8px}
+    button{padding:10px 14px;font-size:13.5px}
+    /* 更新任务：单列堆叠，整行可点 */
+    .jobs{grid-template-columns:1fr;gap:8px}
+    .jobs button[data-job]{width:100%}
+    /* 定时分组块 */
+    .pgroup{padding:12px 12px 13px;margin-top:16px}
+    /* 时钟：竖排左对齐 */
+    .clockwrap{width:100%;text-align:left!important;margin-top:10px}
+    .clock{font-size:14px;padding:6px 10px}
+    /* 定时规则：换行后每项占满 */
+    .job{padding:11px}
+    .rule{gap:6px}
+    .rule .next{margin-left:0;flex:1 1 100%;order:9}
+    .rule select{width:auto!important;flex:1 1 auto;min-width:74px}
+    .rule input[type=number]{width:56px!important}
+    .rule input[type=time]{width:104px}
+    /* 赛季表格：横向滚动，不挤压变形 */
+    .scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px}
+    .scrollx table{min-width:620px}
+    #log{height:260px;font-size:11.5px;padding:10px}
+    input[type=password]{max-width:100%}
+    .notes>summary{padding:12px 0 3px;font-size:13px}
+  }
+  @media (max-width:400px){
+    .wrap{padding:12px 9px 36px}
+    .card{padding:12px 11px}
+    .pgroup{padding:11px 10px 12px}
+    .rule .lbl{min-width:0;flex:1 1 100%}
+  }
+  @media (max-width:380px){
+    .jobs button[data-job] .t{font-size:13px}
+  }
+  /* 触屏：加大点击区 */
+  @media (pointer:coarse){
+    button{padding:11px 15px}
+    .iconbtn{padding:7px 11px;font-size:13px}
+    .rule select,.rule input[type=time]{height:36px}
+    input[type=checkbox]{width:19px;height:19px}
+    .notes>summary{padding:12px 0 4px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>三角洲改枪 · 数据更新</h1>
+  <div class="sub"><a href="/" style="color:#58a6ff">← 返回网页版</a>　·　仅在本地服务器运行时可用。更新会覆盖 <code>data/</code> 与 <code>web/index.html</code>，更新前自动备份到 <code>backup/</code>。</div>
+
+  <!-- 登录 -->
+  <div class="card" id="loginCard">
+    <h2>① 输入密码</h2>
+    <div style="max-width:360px">
+      <label>管理密码（文件：tools/admin.pw）</label>
+      <input type="password" id="pw" placeholder="请输入密码" autocomplete="current-password">
+    </div>
+    <div class="row" style="margin-top:14px">
+      <button class="primary" id="btnLogin">登录</button>
+      <a href="/" style="color:#58a6ff;font-size:13px;margin-left:6px">← 返回网页版</a>
+      <span class="dim" id="loginMsg"></span>
+    </div>
+    <details class="notes">
+      <summary>说明</summary>
+      <div class="notes-body">
+        <ul>
+          <li>管理页仅在本地服务器运行时可用。</li>
+          <li>更新会覆盖 <code>data/</code> 与 <code>web/index.html</code>，更新前自动备份到 <code>backup/</code>。</li>
+          <li>密码存在 <code>tools/admin.pw</code>（首行），可随时修改。</li>
+          <li>登录状态存在浏览器会话中，关闭标签页后需重新登录。</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <!-- 主体 -->
+  <div class="card hide" id="mainCard">
+    <h2>② 选择更新内容</h2>
+    <div class="jobs">
+      <button class="primary" data-job="price"><span class="t">① 只刷价格</span><span class="m">~20 秒 · 日常</span></button>
+      <button data-job="dfttk"><span class="t">② 刷枪械/配件数值</span><span class="m">~2 分钟 · DFTTK</span></button>
+      <button data-job="all"><span class="t">③ 全量重建</span><span class="m">~3 分钟 · 版本更新后</span></button>
+      <button data-job="rebuild"><span class="t">仅重建网页</span><span class="m">~10 秒 · 不联网</span></button>
+    </div>
+    <details class="notes">
+      <summary>说明</summary>
+      <div class="notes-body">
+        <ul>
+          <li><b>数值唯一来源：DFTTK</b>（<code>dfttk.com/data/v3</code>，只取烽火地带 sol 模式）</li>
+          <li><b>价格唯一来源：moligod</b>（交易行最低挂单价，更新最快）</li>
+          <li><b>① 只刷价格</b>：moligod 交易行现价。价格天天变，建议每次用前点一次。</li>
+          <li><b>② 刷数值</b>：DFTTK 全量 —— 伤害/护甲/初速/弹匣容量/射速 + 配件显示属性 + 槽位解锁 + 精校 + 弹道。<b>强制重抓</b>（--force）。</li>
+          <li><b>③ 全量重建</b>：①+② 一起跑，版本更新后用。</li>
+          <li><b>仅重建网页</b>：用本地已有数据重新生成 <code>web/index.html</code>，不联网。</li>
+          <li>赛季公告的改动（官方已公布但源未同步）记录在 <code>data/changelog/season_notes.json</code>，会并入版本改动面板。</li>
+        </ul>
+      </div>
+    </details>
+    <!-- 定时更新 -->
+    <div class="pgroup">
+      <div class="pgroup-h"><span>定时更新</span><span class="cnt">服务需保持运行</span></div>
+      <div class="row" style="justify-content:space-between;margin-bottom:12px;align-items:flex-start">
+        <div class="hint" style="margin:0;flex:1 1 240px">
+          到点自动跑「① 只刷价格」或「② 刷数值」，无需打开页面。
+        </div>
+        <div class="clockwrap" style="text-align:right">
+          <div class="dim" style="font-size:12px;margin-bottom:4px">服务器当前时间</div>
+          <div class="clock" id="clock">--:--:--</div>
+          <div class="dim" id="clockSub" style="font-size:11.5px;margin-top:3px"></div>
+        </div>
+      </div>
+      <div id="schedList"></div>
+      <!-- 数据新鲜度：区分「我们何时抓」与「源快照何时生成」 -->
+      <div id="freshBox" class="fresh"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="primary" id="btnSchedSave">保存定时配置</button>
+        <button id="btnSchedReload">重新读取</button>
+        <span class="dim" id="schedMsg"></span>
+      </div>
+      <details class="notes">
+        <summary>说明</summary>
+        <div class="notes-body">
+          <ul>
+            <li>每个任务可设<b>多个时间点</b>（如早 8 点 + 晚 8 点），最多 12 个。</li>
+            <li>三种频率：<b>每天</b> / <b>每周星期几</b> / <b>每月几号</b>（当月无此日时取月末）。</li>
+            <li>配置存 <code>tools/schedule.json</code>，改完<b>立即生效</b>，重启服务也不会丢。</li>
+            <li>调度是服务内部的常驻线程，<b>不依赖 crontab</b>；服务停止则不触发。</li>
+            <li>错过不超过 15 分钟会补跑，超过则跳过等下一个周期。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- 赛季管理 -->
+    <div class="pgroup">
+      <div class="pgroup-h"><span>赛季管理</span><span class="cnt">改完需重建网页</span></div>
+      <div class="row" style="margin-bottom:12px">
+        <div style="display:flex;flex-direction:column;gap:5px">
+          <label style="margin:0">当前赛季代号</label>
+          <input id="curSeason" type="text" style="width:140px" placeholder="S12">
+        </div>
+        <button id="btnSeasonSave" style="align-self:flex-end">保存赛季配置</button>
+        <span class="dim" id="seasonMsg"></span>
+      </div>
+      <div class="scrollx">
+      <table id="seasonTbl" style="width:100%;border-collapse:collapse;font-size:13px">
+        <thead>
+          <tr style="color:#8b949e;font-size:12px">
+            <th style="text-align:left;padding:6px 8px">代号</th>
+            <th style="text-align:left;padding:6px 8px">显示名称</th>
+            <th style="text-align:left;padding:6px 8px">开始日</th>
+            <th style="text-align:left;padding:6px 8px">结束日（空=进行中）</th>
+            <th style="text-align:left;padding:6px 8px">备注</th>
+            <th style="padding:6px 8px"></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button id="btnSeasonAdd">+ 新增赛季</button>
+      </div>
+      <details class="notes">
+        <summary>说明</summary>
+        <div class="notes-body">
+          <ul>
+            <li>赛季档案存在 <code>data/changelog/seasons.json</code>。</li>
+            <li>改完点保存后，<b>需要执行一次「仅重建网页」</b>才会反映到页面的「版本改动」面板。</li>
+            <li><b>当前赛季</b>：新赛季开始时把 current 改成新代号，并在下方表格补一行。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <div class="barwrap">
+      <div class="bar"><i id="bar"></i></div>
+      <div class="row" style="justify-content:space-between;margin-bottom:10px">
+        <span class="dim" id="status">就绪</span>
+        <button id="btnClear">清空日志</button>
+      </div>
+      <div id="log"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let TOKEN = sessionStorage.getItem("dfgun_token") || "";
+const $ = id => document.getElementById(id);
+
+function addLine(o){
+  const d = document.createElement("div");
+  d.textContent = o.text || "";
+  for(const k of ["cmd","ok","err","warn","info"]) if(o[k]) d.className = k;
+  $("log").appendChild(d);
+  $("log").scrollTop = $("log").scrollHeight;
+}
+function setPct(p){ $("bar").style.width = Math.max(0, Math.min(100, p | 0)) + "%"; }
+function setStatus(t){ $("status").textContent = t; }
+function busy(on){
+  document.querySelectorAll("#mainCard button[data-job]").forEach(b => b.disabled = on);
+}
+
+/* ---------- 登录态失效统一处理 ----------
+   ★ 之前的问题：token 存在 sessionStorage，服务重启后 token 失效，
+     但页面仍然显示「已登录」（因为本地还有 token），
+     直到用户点「保存定时配置」才报「未登录或登录已过期」，
+     用户完全不知道发生了什么。
+   现在：
+     ① 任何请求返回 401 → 立即清掉本地 token、切回登录卡片、给出明确提示
+     ② 页面加载时主动校验一次 token，失效则直接回到登录界面
+*/
+function logout(msg){
+  TOKEN = "";
+  sessionStorage.removeItem("dfgun_token");
+  $("mainCard").classList.add("hide");
+  $("loginCard").classList.remove("hide");
+  const lm = $("loginMsg");
+  if(lm) lm.textContent = msg || "登录已过期，请重新登录";
+  const pw = $("pw");
+  if(pw) pw.focus();
+}
+
+/* 统一解析响应：401 自动登出并返回 null */
+async function apiFetch(url, opts){
+  const r = await fetch(url, opts);
+  if(r.status === 401){
+    let j = null;
+    try{ j = await r.json(); }catch(_){}
+    logout((j && j.err) ? j.err + "，请重新登录" : "登录已过期，请重新登录");
+    return null;
+  }
+  return r;
+}
+
+/* 启动时校验 token 是否仍然有效（服务可能重启过） */
+async function verifyToken(){
+  if(!TOKEN) return false;
+  try{
+    const r = await fetch("/api/schedule");
+    if(r.status === 401){ logout("登录已过期，请重新登录"); return false; }
+    return true;
+  }catch(_){ return true; }   // 网络问题不误判，保持登录态
+}
+
+async function login(){
+  const pw = $("pw").value;
+  if(!pw){ $("loginMsg").textContent = "请输入密码"; return; }
+  $("loginMsg").textContent = "验证中…";
+  try{
+    const r = await fetch("/api/login", {method:"POST",
+      headers:{"Content-Type":"application/json"}, body: JSON.stringify({pw})});
+    const j = await r.json();
+    if(j.ok){
+      TOKEN = j.token; sessionStorage.setItem("dfgun_token", TOKEN);
+      $("loginCard").classList.add("hide");
+      $("mainCard").classList.remove("hide");
+      addLine({text:"✓ 已登录", ok:true});
+      loadSeasons();
+      loadSchedule();
+    }else{
+      $("loginMsg").textContent = j.err || "登录失败";
+    }
+  }catch(e){ $("loginMsg").textContent = "无法连接服务器：" + e.message; }
+}
+
+async function start(job){
+  if(!TOKEN){ $("mainCard").classList.add("hide"); $("loginCard").classList.remove("hide"); return; }
+  busy(true); setPct(0); $("log").innerHTML = "";
+  setStatus("启动中…");
+  try{
+    const r = await apiFetch("/api/update", {method:"POST",
+      headers:{"Content-Type":"application/json","X-Token":TOKEN},
+      body: JSON.stringify({job})});
+    if(!r) return;                       // 401 已由 apiFetch 处理
+    const j = await r.json();
+    if(!j.ok){ addLine({text:"✗ " + (j.err||"启动失败"), err:true}); busy(false); setStatus("失败"); return; }
+    stream(j.id, job);
+  }catch(e){ addLine({text:"✗ " + e.message, err:true}); busy(false); setStatus("失败"); }
+}
+
+function stream(id, job){
+  const es = new EventSource("/api/stream?id=" + encodeURIComponent(id) +
+                             "&token=" + encodeURIComponent(TOKEN));
+  es.onmessage = e => {
+    const d = JSON.parse(e.data);
+    if(d.err){ addLine({text:"✗ " + d.err, err:true}); es.close(); busy(false); return; }
+    if(d.line) addLine(d.line);
+    if(typeof d.pct === "number") setPct(d.pct);
+    if(d.done){
+      es.close(); busy(false);
+      if(d.code === 0){
+        setPct(100);
+        setStatus("✓ 完成于 " + new Date().toLocaleTimeString());
+        /* ★ 不要硬编码端口：旧文案写死 8777，而服务默认跑在 33333，
+           用户照提示打开会打不开。直接用当前页面的 origin。 */
+        addLine({text:"—— 刷新 " + location.origin + "/ 即可看到新数据 ——", info:true});
+      }else{
+        setStatus("✗ 失败（退出码 " + d.code + "）");
+      }
+    }
+  };
+  es.onerror = () => { es.close(); busy(false); setStatus("连接中断"); };
+}
+
+/* ---------- 定时更新 ---------- */
+const WD = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"];
+const JOB_LABEL = { price: "① 只刷价格", dfttk: "② 刷数值" };
+const MAX_RULES = 12;
+let SCHED = null;
+let clockSkew = 0;          // 服务器时间 - 本机时间（毫秒）
+
+function pad(n){ return String(n).padStart(2, "0"); }
+function esc(s){
+  return String(s == null ? "" : s).replace(/[&<>"']/g,
+    c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+/* 时钟以服务器时间为准：用一次请求拿到 serverMs，算出偏差后本地自走，
+   避免手机/电脑时间不准导致「下次运行」显示错乱。 */
+function tickClock(){
+  const d = new Date(Date.now() + clockSkew);
+  const txt = `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())} `
+            + `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+  const el = $("clock");
+  if(el) el.textContent = txt;
+  const sub = $("clockSub");
+  if(sub) sub.textContent = WD[(d.getDay() + 6) % 7] + (SCHED && SCHED.tz ? " · " + SCHED.tz : "");
+}
+setInterval(tickClock, 1000);
+
+/* 定时任务跑完后，「上次运行 / 下次运行」需要自动跟着变。
+   但用户正在编辑表单时不能重建 DOM（会丢掉输入焦点），所以加几道门槛。 */
+let lastSaveAt = 0;
+
+setInterval(async () => {
+  if(!TOKEN || $("mainCard").classList.contains("hide")) return;
+  if(Date.now() - lastSaveAt < 8000) return;              // 刚保存，别抢
+  const ae = document.activeElement;
+  if(ae && $("schedList").contains(ae)) return;           // 正在编辑
+  try{
+    const r = await fetch("/api/schedule");
+    const j = await r.json();
+    if(!j.ok) return;
+    const sig = JSON.stringify(j.jobs);
+    SCHED = j; clockSkew = j.serverMs - Date.now();
+    if(sig !== lastSig) renderSched();                    // 内容真变了才重绘
+  }catch(_){ /* 网络闪断不打扰用户 */ }
+}, 30000);
+
+let lastSig = "";
+
+async function loadSchedule(){
+  try{
+    const r = await fetch("/api/schedule");
+    const j = await r.json();
+    if(!j.ok){ $("schedMsg").textContent = j.err || "读取失败"; return; }
+    SCHED = j;
+    clockSkew = j.serverMs - Date.now();
+    lastSig = JSON.stringify(j.jobs);
+    tickClock();
+    renderSched();
+  }catch(e){ $("schedMsg").textContent = "无法连接服务器：" + e.message; }
+}
+
+function fmtLast(c){
+  if(!c.lastRunAt) return "上次：—";
+  const s = c.lastRunAt.replace("T", " ").slice(0, 16);
+  if(c.lastCode === -2) return `上次：${s}（跳过：${c.lastErr || "忙"}）`;
+  if(c.lastCode === 0) return `上次：${s} ✓ 成功`;
+  if(c.lastCode != null) return `上次：${s} ✗ 失败（${c.lastErr || "退出码 " + c.lastCode}）`;
+  /* lastCode 为 null：旧版本没回写结果，或任务刚启动 */
+  return `上次：${s}（结果未记录）`;
+}
+
+/* 把一条规则转成一句话，给移动端/汇总用 */
+function ruleText(r){
+  const t = r.time || "08:00";
+  if(r.mode === "weekly") return `每周${WD[(r.weekday|0) % 7].slice(1)} ${t}`;
+  if(r.mode === "monthly") return `每月 ${r.day|0} 号 ${t}`;
+  return `每天 ${t}`;
+}
+
+function ruleRow(key, idx, r){
+  const wdOpts = WD.map((w, i) =>
+    `<option value="${i}"${(r.weekday|0) === i ? " selected" : ""}>${w}</option>`).join("");
+  return `
+    <div class="rule" data-idx="${idx}">
+      <span class="lbl">第${idx+1}个</span>
+      <select data-k="mode" style="width:84px">
+        <option value="daily"${r.mode === "daily" ? " selected" : ""}>每天</option>
+        <option value="weekly"${r.mode === "weekly" ? " selected" : ""}>每周</option>
+        <option value="monthly"${r.mode === "monthly" ? " selected" : ""}>每月</option>
+      </select>
+      <span data-slot="weekday"><select data-k="weekday" style="width:78px">${wdOpts}</select></span>
+      <span data-slot="day">每月
+        <input type="number" data-k="day" min="1" max="31" value="${r.day|0}" style="width:58px"> 号</span>
+      <input type="time" data-k="time" value="${esc(r.time || "08:00")}">
+      <button class="iconbtn rm" data-rm="${idx}" title="删除这个时间点">✕</button>
+      <span class="next" data-next>${esc(r.nextRun || "")}</span>
+    </div>`;
+}
+
+/* 数据新鲜度面板：把「抓取时刻」与「源快照时刻」分开显示。
+   ★ 关键：两者不同是正常的 —— moligod 快照有 TTL（通常 300 秒），
+     在 TTL 内重复抓取会拿到同一份快照，此时抓取时间会变、快照时间不变。 */
+function renderFresh(){
+  const box = $("freshBox"); if(!box) return;
+  const d = (SCHED && SCHED.data) || {};
+  const f = d.fetchedAt, s = d.snapshotAt, ttl = (d.ttl | 0);
+  if(!f){ box.innerHTML = '<span class="warn2">尚未抓取过价格数据</span>'; return; }
+
+  const ttlMin = ttl ? Math.round(ttl / 60) : 0;
+  let h = `<div><b>价格数据</b></div>`;
+  h += `<div>抓取时刻 <code>${esc(f)}</code>`
+     + `　（= 最后一次成功写入本地数据的时刻）</div>`;
+  if(s){
+    h += `<div>源快照 <code>${esc(s)}</code>`;
+    if(ttlMin) h += `　（moligod 每 ${ttlMin} 分钟才刷新一次）`;
+    h += `</div>`;
+    /* 抓取晚于快照是正常现象，给出人话解释 */
+    if(f.slice(0,16) !== s.slice(0,16)){
+      h += `<div class="dim" style="margin-top:4px">`
+         + `两者不同属正常：抓取时间是我们去拉的时刻，快照时间是上游生成数据的时刻。`
+         + `若抓取时间更新但快照没变，说明上游还没到刷新点（仍在 ${ttlMin} 分钟 TTL 内）。`
+         + `</div>`;
+    }else{
+      h += `<div class="ok" style="margin-top:4px">✓ 抓到的就是最新快照</div>`;
+    }
+  }
+  if(d.specialOpsAt){
+    h += `<div style="margin-top:6px">特勤处制造数据 <code>${esc(d.specialOpsAt)}</code></div>`;
+  }
+  box.innerHTML = h;
+}
+
+function renderSched(){
+  const box = $("schedList");
+  if(!box) return;
+  box.innerHTML = "";
+  for(const key of ["price", "dfttk"]){
+    const c = (SCHED.jobs || {})[key] || {};
+    const rules = c.rules || [];
+    const wrap = document.createElement("div");
+    wrap.className = "job" + (c.enabled ? " on" : "");
+    wrap.dataset.key = key;
+    wrap.innerHTML = `
+      <div class="job-head">
+        <label class="switch">
+          <input type="checkbox" data-k="enabled"${c.enabled ? " checked" : ""}>
+          <span class="name">${JOB_LABEL[key]}</span>
+        </label>
+        <span class="sum">${rules.length} 个时间点${c.enabled && c.nextRun ? " · 下次 " + esc(c.nextRun) : ""}</span>
+      </div>
+      <div class="rules">${rules.map((r, i) => ruleRow(key, i, r)).join("")}</div>
+      <div class="row" style="margin-top:8px">
+        <button class="iconbtn add" data-add>+ 添加时间点</button>
+        <span class="dim" style="font-size:12px">${esc(fmtLast(c))}</span>
+      </div>`;
+    box.appendChild(wrap);
+
+    // 按 mode 显隐：每周显示星期，每月显示日期，每天两者都藏
+    wrap.querySelectorAll(".rule").forEach(row => {
+      const sync = () => {
+        const mode = row.querySelector('[data-k="mode"]').value;
+        row.querySelector('[data-slot="weekday"]').style.display = mode === "weekly" ? "" : "none";
+        row.querySelector('[data-slot="day"]').style.display = mode === "monthly" ? "" : "none";
+      };
+      row.querySelector('[data-k="mode"]').onchange = () => { sync(); markDirty(); };
+      row.querySelectorAll("input,select").forEach(el => {
+        el.addEventListener("change", markDirty);
+      });
+      sync();
+    });
+
+    wrap.querySelector('[data-k="enabled"]').onchange = e => {
+      wrap.classList.toggle("on", e.target.checked);
+      markDirty();
+    };
+    wrap.querySelectorAll("[data-rm]").forEach(b => {
+      b.onclick = () => {
+        const i = +b.dataset.rm;
+        const cur = SCHED.jobs[key].rules;
+        if(cur.length <= 1){ $("schedMsg").textContent = "至少保留 1 个时间点"; return; }
+        cur.splice(i, 1);
+        renderSched();
+        $("schedMsg").textContent = "已删除一个时间点，记得点「保存定时配置」";
+      };
+    });
+    wrap.querySelector("[data-add]").onclick = () => {
+      const cur = SCHED.jobs[key].rules;
+      if(cur.length >= MAX_RULES){ $("schedMsg").textContent = `最多 ${MAX_RULES} 个时间点`; return; }
+      cur.push({ mode:"daily", weekday:1, day:1, time:"08:00" });
+      renderSched();
+      $("schedMsg").textContent = "已添加一个时间点，记得点「保存定时配置」";
+    };
+  }
+  renderFresh();          // 数据新鲜度面板随定时列表一起刷新
+}
+
+function markDirty(){ /* 占位：改动后由「保存」统一提交 */ }
+
+$("btnSchedReload").onclick = () => { $("schedMsg").textContent = ""; loadSchedule(); };
+
+$("btnSchedSave").onclick = async () => {
+  // 从 DOM 收集（用户可能在没触发 change 的情况下改了值）
+  const jobs = {};
+  document.querySelectorAll("#schedList .job").forEach(wrap => {
+    const key = wrap.dataset.key;
+    const enabled = wrap.querySelector('[data-k="enabled"]').checked;
+    const rules = [];
+    wrap.querySelectorAll(".rule").forEach(row => {
+      const g = k => row.querySelector(`[data-k="${k}"]`);
+      rules.push({
+        mode: g("mode").value,
+        weekday: parseInt(g("weekday").value, 10) || 0,
+        day: parseInt(g("day").value, 10) || 1,
+        time: g("time").value || "08:00",
+      });
+    });
+    jobs[key] = { enabled, rules };
+  });
+  $("schedMsg").textContent = "保存中…";
+  try{
+    const r = await apiFetch("/api/schedule", {
+      method:"POST",
+      headers:{"Content-Type":"application/json","X-Token":TOKEN},
+      body: JSON.stringify({jobs})
+    });
+    if(!r) return;                       // 401 已由 apiFetch 处理
+    const j = await r.json();
+    if(!j.ok){ $("schedMsg").textContent = "✗ " + (j.err || "保存失败"); return; }
+    lastSaveAt = Date.now();
+    SCHED = j;
+    clockSkew = j.serverMs - Date.now();
+    lastSig = JSON.stringify(j.jobs);
+    renderSched();
+    $("schedMsg").textContent = "✓ 已保存，已生效";
+  }catch(e){ $("schedMsg").textContent = "✗ " + e.message; }
+};
+
+/* ---------- 赛季管理 ---------- */
+let SEASONS = null;
+
+async function loadSeasons(){
+  try{
+    const r = await fetch("/api/seasons");
+    const j = await r.json();
+    if(!j.ok){ $("seasonMsg").textContent = j.err || "读取失败"; return; }
+    SEASONS = j.seasons;
+    $("curSeason").value = SEASONS.current || "";
+    renderSeasonTable();
+  }catch(e){ $("seasonMsg").textContent = "无法连接服务器：" + e.message; }
+}
+
+function renderSeasonTable(){
+  const tb = document.querySelector("#seasonTbl tbody");
+  tb.innerHTML = "";
+  const ids = Object.keys(SEASONS.seasons || {});
+  for(const id of ids){
+    const m = SEASONS.seasons[id] || {};
+    const tr = document.createElement("tr");
+    tr.style.borderTop = "1px solid #21262d";
+    tr.innerHTML = `
+      <td style="padding:6px 8px"><code>${id}</code></td>
+      <td style="padding:6px 8px"><input data-k="name" data-id="${id}" value="${m.name||""}"
+          style="width:130px;padding:5px 8px;border-radius:5px;border:1px solid #30363d;background:#0d1117;color:#e6edf3"></td>
+      <td style="padding:6px 8px"><input data-k="start" data-id="${id}" value="${m.start||""}" placeholder="2026-09-01"
+          style="width:110px;padding:5px 8px;border-radius:5px;border:1px solid #30363d;background:#0d1117;color:#e6edf3"></td>
+      <td style="padding:6px 8px"><input data-k="end" data-id="${id}" value="${m.end||""}" placeholder="留空=进行中"
+          style="width:120px;padding:5px 8px;border-radius:5px;border:1px solid #30363d;background:#0d1117;color:#e6edf3"></td>
+      <td style="padding:6px 8px"><input data-k="note" data-id="${id}" value="${m.note||""}"
+          style="width:200px;padding:5px 8px;border-radius:5px;border:1px solid #30363d;background:#0d1117;color:#e6edf3"></td>
+      <td style="padding:6px 8px"><button data-del="${id}" style="padding:4px 10px;font-size:12px">删除</button></td>`;
+    tb.appendChild(tr);
+  }
+  tb.querySelectorAll("input[data-k]").forEach(inp => {
+    inp.onchange = () => {
+      const id = inp.dataset.id, k = inp.dataset.k;
+      if(!SEASONS.seasons[id]) return;
+      SEASONS.seasons[id][k] = inp.value.trim() || null;
+    };
+  });
+  tb.querySelectorAll("button[data-del]").forEach(b => {
+    b.onclick = () => {
+      const id = b.dataset.del;
+      if(id === SEASONS.current){ $("seasonMsg").textContent = "不能删除当前赛季"; return; }
+      if(!confirm("确定删除赛季 " + id + "？历史快照不会删除，但会归到其它赛季。")) return;
+      delete SEASONS.seasons[id];
+      renderSeasonTable();
+    };
+  });
+}
+
+$("btnSeasonAdd").onclick = () => {
+  const id = prompt("新赛季代号（如 S13）：");
+  if(!id) return;
+  if(SEASONS.seasons[id]){ $("seasonMsg").textContent = "代号已存在"; return; }
+  SEASONS.seasons[id] = { name: id, start: "", end: null, note: "" };
+  renderSeasonTable();
+};
+
+$("btnSeasonSave").onclick = async () => {
+  if(!SEASONS){ $("seasonMsg").textContent = "尚未加载"; return; }
+  const cur = $("curSeason").value.trim();
+  if(!cur){ $("seasonMsg").textContent = "当前赛季不能为空"; return; }
+  if(!SEASONS.seasons[cur]){ $("seasonMsg").textContent = "当前赛季代号在表格里不存在"; return; }
+  SEASONS.current = cur;
+  // 空字符串转 null，避免排序时把 "" 当有效值
+  for(const id in SEASONS.seasons){
+    const m = SEASONS.seasons[id];
+    if(m.end === "") m.end = null;
+    if(m.start === "") m.start = null;
+  }
+  $("seasonMsg").textContent = "保存中…";
+  try{
+    const r = await apiFetch("/api/seasons", {
+      method:"POST",
+      headers:{"Content-Type":"application/json","X-Token":TOKEN},
+      body: JSON.stringify({seasons: SEASONS})
+    });
+    if(!r) return;                       // 401 已由 apiFetch 处理
+    const j = await r.json();
+    $("seasonMsg").textContent = j.ok
+      ? "✓ 已保存，请点「仅重建网页」生效"
+      : "✗ " + (j.err || "保存失败");
+  }catch(e){ $("seasonMsg").textContent = "✗ " + e.message; }
+};
+
+$("btnLogin").onclick = login;
+$("pw").addEventListener("keydown", e => { if(e.key === "Enter") login(); });
+$("btnClear").onclick = () => { $("log").innerHTML = ""; };
+document.querySelectorAll("#mainCard button[data-job]").forEach(b => {
+  b.onclick = () => start(b.dataset.job);
+});
+if(TOKEN){
+  /* ★ 先校验 token 是否仍有效（服务可能重启过，内存/磁盘 token 都可能失效），
+     有效才显示主面板；失效则直接回到登录界面并提示。 */
+  $("loginCard").classList.add("hide");
+  $("mainCard").classList.remove("hide");
+  addLine({text:"（校验登录状态…）", dim:true});
+  verifyToken().then(ok => {
+    if(!ok) return;                     // 已由 logout() 切回登录卡片
+    addLine({text:"（已保留上次登录状态）", dim:true});
+    loadSeasons();
+    loadSchedule();
+  });
+}
+</script>
+</body>
+</html>

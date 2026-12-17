@@ -1,0 +1,38 @@
+{
+ "price": {
+  "enabled": true,
+  "rules": [
+   {
+    "mode": "daily",
+    "weekday": 1,
+    "day": 1,
+    "time": "07:01"
+   },
+   {
+    "mode": "daily",
+    "weekday": 1,
+    "day": 1,
+    "time": "19:00"
+   }
+  ],
+  "lastSlot": "2026-12-17 19:00",
+  "lastRunAt": "2026-12-17T19:00:05",
+  "lastCode": 0,
+  "lastErr": null
+ },
+ "dfttk": {
+  "enabled": false,
+  "rules": [
+   {
+    "mode": "daily",
+    "weekday": 1,
+    "day": 1,
+    "time": "08:00"
+   }
+  ],
+  "lastSlot": null,
+  "lastRunAt": null,
+  "lastCode": null,
+  "lastErr": null
+ }
+}

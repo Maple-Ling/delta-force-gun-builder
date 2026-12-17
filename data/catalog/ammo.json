@@ -1,0 +1,1064 @@
+[
+ {
+  "objectID": 37150600001,
+  "name": "6.8x51mm AP",
+  "caliber": "6.8x51mm",
+  "grade": 6,
+  "penetrationLevel": 6,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37170600001,
+  "name": "7.62x51mm M61",
+  "caliber": "7.62x51mm",
+  "grade": 6,
+  "penetrationLevel": 6,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37180600001,
+  "name": "7.62x54R SNB",
+  "caliber": "7.62x54mm",
+  "grade": 6,
+  "penetrationLevel": 6,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37240700001,
+  "name": ".338 Lap Mag AP",
+  "caliber": ".338 Lap Mag",
+  "grade": 6,
+  "penetrationLevel": 7,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37300600001,
+  "name": ".50 BMG M10 RAZOR",
+  "caliber": ".50 BMG",
+  "grade": 6,
+  "penetrationLevel": 6,
+  "harmRatio": 70,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37300600002,
+  "name": ".50 BMG M3 K-0",
+  "caliber": ".50 BMG",
+  "grade": 6,
+  "penetrationLevel": 6,
+  "harmRatio": 70,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37300700001,
+  "name": ".50 BMG M903 SLAP",
+  "caliber": ".50 BMG",
+  "grade": 6,
+  "penetrationLevel": 7,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37100500001,
+  "name": "5.56x45mm M995",
+  "caliber": "5.56x45mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37110500001,
+  "name": "7.62x39mm AP",
+  "caliber": "7.62x39mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37110500002,
+  "name": "7.62*39mm AP SUB",
+  "caliber": "7.62x39mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 105,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37120500001,
+  "name": "5.45x39mm BS",
+  "caliber": "5.45x39mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37120500003,
+  "name": "5.45*39mm BS ST+",
+  "caliber": "5.45x39mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37130500001,
+  "name": "5.8x42mm DVC12",
+  "caliber": "5.8x42mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37130500002,
+  "name": "5.8*42mm DVC12+P",
+  "caliber": "5.8x42mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37140500001,
+  "name": "9x39mm BP",
+  "caliber": "9x39mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37150500001,
+  "name": "6.8x51mm Hybrid",
+  "caliber": "6.8x51mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37150500002,
+  "name": "6.8*51mm PLY-III",
+  "caliber": "6.8x51mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37160500001,
+  "name": "12.7x55mm PS12B",
+  "caliber": "12.7x55mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37170500001,
+  "name": "7.62x51mm M62",
+  "caliber": "7.62x51mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37170500002,
+  "name": "7.62 x 51mm LS",
+  "caliber": "7.62x51mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37180500001,
+  "name": "7.62x54R BT",
+  "caliber": "7.62x54mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37190500001,
+  "name": ".45 ACP Super​",
+  "caliber": ".45 ACP",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 85,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37200500002,
+  "name": "9x19mm 7N30",
+  "caliber": "9x19mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 90,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37210500001,
+  "name": "5.7x28mm SS190",
+  "caliber": "5.7x28mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37230500001,
+  "name": ".50 AE AP",
+  "caliber": ".50 AE",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37260500001,
+  "name": "4.6x30mm AP SX",
+  "caliber": "4.6x30mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37260500002,
+  "name": "4.6 x 30mm AP ST",
+  "caliber": "4.6x30mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 125,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37270500001,
+  "name": "碳纤维穿甲箭矢",
+  "caliber": "复合弓箭矢",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37270500002,
+  "name": "碳纤维散射箭矢",
+  "caliber": "复合弓箭矢",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 30,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37280500001,
+  "name": ".300BLK",
+  "caliber": "7.62x35mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37280500003,
+  "name": ".300 BLK TTV",
+  "caliber": "7.62x35mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 95,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37290500001,
+  "name": "45-70 Govt FTX",
+  "caliber": ".45-70mm",
+  "grade": 5,
+  "penetrationLevel": 5,
+  "harmRatio": 100,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37100400001,
+  "name": "5.56x45mm M855A1",
+  "caliber": "5.56x45mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37100400002,
+  "name": "5.56*45mm M855A1 APC+",
+  "caliber": "5.56x45mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 110,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37100400003,
+  "name": "5.56x45mm CINDER",
+  "caliber": "5.56x45mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37110400001,
+  "name": "7.62x39mm BP",
+  "caliber": "7.62x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37110400002,
+  "name": "7.62*39mm BP SUB",
+  "caliber": "7.62x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 105,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37120400001,
+  "name": "5.45x39mm BT",
+  "caliber": "5.45x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37120400002,
+  "name": "5.45x39mm BT +P",
+  "caliber": "5.45x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 110,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37120400003,
+  "name": "5.45*39mm BT ST",
+  "caliber": "5.45x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37120400004,
+  "name": "5.45x39mm SPALL",
+  "caliber": "5.45x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37130400001,
+  "name": "5.8x42mm DBP10",
+  "caliber": "5.8x42mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37130400002,
+  "name": "5.8*42mm DBP10+P",
+  "caliber": "5.8x42mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37140400001,
+  "name": "9x39mm SP6",
+  "caliber": "9x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37140400002,
+  "name": "9*39mm PAB-9",
+  "caliber": "9x39mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 85,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37150400001,
+  "name": "6.8x51mm FMJ",
+  "caliber": "6.8x51mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37150400002,
+  "name": "6.8*51mm PLY-II",
+  "caliber": "6.8x51mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37160400001,
+  "name": "12.7x55mm PS12",
+  "caliber": "12.7x55mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37160400002,
+  "name": "12.7x55mm PD12双头弹",
+  "caliber": "12.7x55mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 66,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37170400001,
+  "name": "7.62x51mm M80",
+  "caliber": "7.62x51mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37180400001,
+  "name": "7.62x54R LPS",
+  "caliber": "7.62x54mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37190000002,
+  "name": ".45 ACP CT",
+  "caliber": ".45 ACP",
+  "grade": 4,
+  "penetrationLevel": null,
+  "harmRatio": 100,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37190400001,
+  "name": ".45 ACP AP",
+  "caliber": ".45 ACP",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37200000002,
+  "name": "9*19mm CT",
+  "caliber": "9x19mm",
+  "grade": 4,
+  "penetrationLevel": null,
+  "harmRatio": 100,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37200400001,
+  "name": "9x19mm PBP",
+  "caliber": "9x19mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37210400001,
+  "name": "5.7x28mm SS193",
+  "caliber": "5.7x28mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37210400002,
+  "name": "5.7 x 28mm HT+",
+  "caliber": "5.7x28mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 120,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37220400001,
+  "name": ".357 Magnum FMJ",
+  "caliber": ".357 Magnum",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37230400001,
+  "name": ".50 AE FMJ",
+  "caliber": ".50 AE",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37250400002,
+  "name": "12 Gauge独头 AP-20",
+  "caliber": "12 Gauge",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 480,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37250400003,
+  "name": "12 Gauge 龙息弹",
+  "caliber": "12 Gauge",
+  "grade": 4,
+  "penetrationLevel": null,
+  "harmRatio": 110,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37250400004,
+  "name": "12 Gauge 独头 APX",
+  "caliber": "12 Gauge",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 530,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37250400005,
+  "name": "12 Gauge DART",
+  "caliber": "12 Gauge",
+  "grade": 4,
+  "penetrationLevel": 3,
+  "harmRatio": 85,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37260000002,
+  "name": "4.6 x 30mm CT",
+  "caliber": "4.6x30mm",
+  "grade": 4,
+  "penetrationLevel": null,
+  "harmRatio": 185,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37260400001,
+  "name": "4.6x30mm FMJ SX",
+  "caliber": "4.6x30mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37260400002,
+  "name": "4.6 x 30mm FMJ ST",
+  "caliber": "4.6x30mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 125,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37270400001,
+  "name": "碳纤维刺骨箭矢",
+  "caliber": "复合弓箭矢",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37280400001,
+  "name": ".300BLK",
+  "caliber": "7.62x35mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37280400002,
+  "name": ".300BLK BCP SUB",
+  "caliber": "7.62x35mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 105,
+  "armorHarmLevel": "高"
+ },
+ {
+  "objectID": 37280400003,
+  "name": ".300 BLK TIV",
+  "caliber": "7.62x35mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 95,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37290400001,
+  "name": "45-70 Govt FMJ",
+  "caliber": ".45-70mm",
+  "grade": 4,
+  "penetrationLevel": 4,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37100300001,
+  "name": "5.56x45mm M855",
+  "caliber": "5.56x45mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37100300002,
+  "name": "5.56*45mm M855 APC",
+  "caliber": "5.56x45mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 110,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37110300001,
+  "name": "7.62x39mm PS",
+  "caliber": "7.62x39mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37120300001,
+  "name": "5.45x39mm PS",
+  "caliber": "5.45x39mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37130300001,
+  "name": "5.8x42mm DVP88",
+  "caliber": "5.8x42mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37140300001,
+  "name": "9x39mm SP5",
+  "caliber": "9x39mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37140300002,
+  "name": "9*39mm PAB-7",
+  "caliber": "9x39mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 85,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37150300002,
+  "name": "6.8*51mm PLY-I",
+  "caliber": "6.8x51mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37160300001,
+  "name": "12.7x55mm PS12A",
+  "caliber": "12.7x55mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37170300001,
+  "name": "7.62x51mm BPZ",
+  "caliber": "7.62x51mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37180300001,
+  "name": "7.62x54R T46M",
+  "caliber": "7.62x54mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37190000001,
+  "name": ".45 ACP RIP",
+  "caliber": ".45 ACP",
+  "grade": 3,
+  "penetrationLevel": null,
+  "harmRatio": 135,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37190300001,
+  "name": ".45 ACP FMJ",
+  "caliber": ".45 ACP",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37200000001,
+  "name": "9x19mm RIP",
+  "caliber": "9x19mm",
+  "grade": 3,
+  "penetrationLevel": null,
+  "harmRatio": 140,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37200300001,
+  "name": "9x19mm AP6.3",
+  "caliber": "9x19mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37210000001,
+  "name": "5.7x28mm R37.F",
+  "caliber": "5.7x28mm",
+  "grade": 3,
+  "penetrationLevel": null,
+  "harmRatio": 140,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37210300001,
+  "name": "5.7x28mm L191",
+  "caliber": "5.7x28mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37220000001,
+  "name": ".357 Magnum 9号霰射\"鼠弹\"",
+  "caliber": ".357 Magnum",
+  "grade": 3,
+  "penetrationLevel": null,
+  "harmRatio": 40,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37220300001,
+  "name": ".357 Magnum JHP",
+  "caliber": ".357 Magnum",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37230300001,
+  "name": ".50 AE JHP",
+  "caliber": ".50 AE",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37250000001,
+  "name": "12 Gauge 8.5毫米鹿弹",
+  "caliber": "12 Gauge",
+  "grade": 3,
+  "penetrationLevel": null,
+  "harmRatio": 130,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37250300001,
+  "name": "12 Gauge 箭形弹",
+  "caliber": "12 Gauge",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 85,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37250300002,
+  "name": "12 Gauge独头 FTX",
+  "caliber": "12 Gauge",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 480,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37260300001,
+  "name": "4.6x30mm Subsonic SX",
+  "caliber": "4.6x30mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37270300001,
+  "name": "玻纤柳叶箭矢",
+  "caliber": "复合弓箭矢",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37280300001,
+  "name": ".300BLK",
+  "caliber": "7.62x35mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 100,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37280300002,
+  "name": ".300BLK V SUB",
+  "caliber": "7.62x35mm",
+  "grade": 3,
+  "penetrationLevel": 3,
+  "harmRatio": 105,
+  "armorHarmLevel": "中"
+ },
+ {
+  "objectID": 37290300001,
+  "name": "45-70 Govt RN",
+  "caliber": ".45-70mm",
+  "grade": 3,
+  "penetrationLevel": null,
+  "harmRatio": 150,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37100200001,
+  "name": "5.56x45mm FMJ",
+  "caliber": "5.56x45mm",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37110200001,
+  "name": "7.62x39mm T45M",
+  "caliber": "7.62x39mm",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37120200001,
+  "name": "5.45x39mm T",
+  "caliber": "5.45x39mm",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37130200001,
+  "name": "5.8x42mm DBP87",
+  "caliber": "5.8x42mm",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37170200001,
+  "name": "7.62x51mm UN",
+  "caliber": "7.62x51mm",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37190200001,
+  "name": ".45 ACP JHP",
+  "caliber": ".45 ACP",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37200200001,
+  "name": "9x19mm Pst",
+  "caliber": "9x19mm",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37210200001,
+  "name": "5.7x28mm SS197SR",
+  "caliber": "5.7x28mm",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 120,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37220200001,
+  "name": ".357 Magnum HP",
+  "caliber": ".357 Magnum",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37230200001,
+  "name": ".50 AE HP",
+  "caliber": ".50 AE",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37250000002,
+  "name": "12 Gauge独头 RIP",
+  "caliber": "12 Gauge",
+  "grade": 2,
+  "penetrationLevel": null,
+  "harmRatio": 550,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37250200002,
+  "name": "12 Gauge独头 GT",
+  "caliber": "12 Gauge",
+  "grade": 2,
+  "penetrationLevel": 2,
+  "harmRatio": 480,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37100100001,
+  "name": "5.56x45mm RRLP",
+  "caliber": "5.56x45mm",
+  "grade": 1,
+  "penetrationLevel": 1,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37110100001,
+  "name": "7.62x39mm LP",
+  "caliber": "7.62x39mm",
+  "grade": 1,
+  "penetrationLevel": 1,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37120100001,
+  "name": "5.45x39mm PRS",
+  "caliber": "5.45x39mm",
+  "grade": 1,
+  "penetrationLevel": 1,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37190100001,
+  "name": ".45 ACP HS",
+  "caliber": ".45 ACP",
+  "grade": 1,
+  "penetrationLevel": 1,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37200100001,
+  "name": "9x19mm PSO",
+  "caliber": "9x19mm",
+  "grade": 1,
+  "penetrationLevel": 1,
+  "harmRatio": 110,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37210100001,
+  "name": "5.7x28mm SS198LF",
+  "caliber": "5.7x28mm",
+  "grade": 1,
+  "penetrationLevel": 1,
+  "harmRatio": 120,
+  "armorHarmLevel": "低"
+ },
+ {
+  "objectID": 37250100001,
+  "name": "12 Gauge 7毫米鹿弹",
+  "caliber": "12 Gauge",
+  "grade": 1,
+  "penetrationLevel": 1,
+  "harmRatio": 105,
+  "armorHarmLevel": "低"
+ }
+]
